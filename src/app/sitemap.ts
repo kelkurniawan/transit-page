@@ -1,6 +1,7 @@
 import type {MetadataRoute} from "next";
 import {getAllPosts} from "@/lib/blog";
 import {routing} from "@/i18n/routing";
+import {getAllServices, SERVICE_SEGMENT} from "@/lib/services";
 
 export const dynamic = "force-static";
 
@@ -29,6 +30,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.8,
       }
     );
+
+    for (const service of getAllServices(locale)) {
+      entries.push({
+        url: urlFor(locale, `/${SERVICE_SEGMENT[locale]}/${service.slug}`),
+        lastModified: new Date(),
+        changeFrequency: "monthly",
+        priority: 0.9,
+      });
+    }
 
     for (const post of getAllPosts(locale)) {
       entries.push({

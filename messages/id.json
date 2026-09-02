@@ -134,6 +134,12 @@
       }
     ]
   },
+  "Service": {
+    "breadcrumbLabel": "Remah roti",
+    "breadcrumbHome": "Beranda",
+    "ctaButton": "Minta Penawaran via WhatsApp",
+    "faqHeading": "Pertanyaan yang Sering Diajukan"
+  },
   "WhyUs": {
     "label": "Track Record Kami",
     "title": "Dipercaya oleh Ratusan Bisnis di Jakarta dan Bandung",

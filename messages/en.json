@@ -134,6 +134,12 @@
       }
     ]
   },
+  "Service": {
+    "breadcrumbLabel": "Breadcrumb",
+    "breadcrumbHome": "Home",
+    "ctaButton": "Request a Quote on WhatsApp",
+    "faqHeading": "Frequently Asked Questions"
+  },
   "WhyUs": {
     "label": "Our Track Record",
     "title": "Trusted by Hundreds of Businesses in Jakarta and Bandung",
