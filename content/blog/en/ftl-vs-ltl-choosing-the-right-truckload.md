@@ -122,4 +122,4 @@ Not sure which one fits your needs? Our team is ready to help assess your situat
 
 ---
 
-[Talk to us about your shipping needs via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20konsultasi%20mengenai%20layanan%20FTL%20atau%20LTL%20untuk%20pengiriman%20Jakarta-Bandung.) — free, no obligation.
+[Talk to us about your shipping needs via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20advice%20on%20FTL%20vs%20LTL%20service%20for%20Jakarta-Bandung%20shipping.) — free, no obligation.

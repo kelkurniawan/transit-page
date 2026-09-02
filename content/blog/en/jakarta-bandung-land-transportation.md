@@ -125,4 +125,4 @@ We serve:
 
 ---
 
-Want to know more about our land freight services? [Contact us via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20menanyakan%20layanan%20pengiriman%20barang.) for a free consultation and a price quote tailored to your business needs.
+Want to know more about our land freight services? [Contact us via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20your%20freight%20services.) for a free consultation and a price quote tailored to your business needs.

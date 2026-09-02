@@ -130,4 +130,4 @@ Document the condition of your goods before shipping (photos before and after pa
 
 ---
 
-Have questions about the best way to pack your goods for Jakarta-Bandung shipping? [Ask us directly on WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20menanyakan%20cara%20packing%20barang%20untuk%20pengiriman%20cargo%20Jakarta-Bandung.) — our team is ready to help.
+Have questions about the best way to pack your goods for Jakarta-Bandung shipping? [Ask us directly on WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20packing%20goods%20for%20Jakarta-Bandung%20cargo%20shipping.) — our team is ready to help.

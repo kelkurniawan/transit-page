@@ -137,4 +137,4 @@ Every business has unique logistics needs. Before you decide, talk it through wi
 
 ---
 
-[Chat with our team via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20mendiskusikan%20kebutuhan%20logistik%20B2B%20untuk%20rute%20Jakarta-Bandung.) for a free consultation. We'll help design a logistics solution that fits your business operations.
+[Chat with our team via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20discuss%20B2B%20logistics%20needs%20for%20the%20Jakarta-Bandung%20route.) for a free consultation. We'll help design a logistics solution that fits your business operations.

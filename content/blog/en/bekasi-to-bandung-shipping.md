@@ -108,4 +108,4 @@ This is ideal for factories, distributors, or any business with predictable ship
 
 ---
 
-Need freight service from Bekasi to Bandung for your business? [Contact us on WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20menanyakan%20layanan%20pengiriman%20barang%20dari%20Bekasi%20ke%20Bandung.) — we're ready to offer a rate that fits your needs and shipping volume.
+Need freight service from Bekasi to Bandung for your business? [Contact us on WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20freight%20service%20from%20Bekasi%20to%20Bandung.) — we're ready to offer a rate that fits your needs and shipping volume.

@@ -137,4 +137,4 @@ You and your logistics partner agree on:
 
 ---
 
-Not sure which service fits your needs? [Discuss your requirements with us via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20konsultasi%20tentang%20pilihan%20layanan%20ekspedisi%20yang%20tepat%20untuk%20bisnis%20saya.) — we'll help you choose the most cost-effective, operationally sound option.
+Not sure which service fits your needs? [Discuss your requirements with us via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20advice%20on%20which%20freight%20service%20is%20right%20for%20my%20business.) — we'll help you choose the most cost-effective, operationally sound option.

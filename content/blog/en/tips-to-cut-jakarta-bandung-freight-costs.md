@@ -118,4 +118,4 @@ The key: **build a strong working relationship with your logistics partner.** A 
 
 ---
 
-Want to talk through cost-efficiency strategies for your business on the Jakarta-Bandung route? [Contact Transit via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20mendiskusikan%20efisiensi%20biaya%20pengiriman%20barang%20Jakarta-Bandung.) — free consultation, no obligation.
+Want to talk through cost-efficiency strategies for your business on the Jakarta-Bandung route? [Contact Transit via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20discuss%20cost%20efficiency%20for%20Jakarta-Bandung%20shipping.) — free consultation, no obligation.

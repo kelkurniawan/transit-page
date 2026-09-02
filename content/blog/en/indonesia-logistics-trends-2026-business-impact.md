@@ -69,4 +69,4 @@ Transit runs two-way freight between Jakarta ⇄ Bandung by road on a fixed dail
 
 ---
 
-[Discuss your distribution needs on WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20mendiskusikan%20kebutuhan%20distribusi%20rutin%20Jakarta-Bandung.) — free consultation, no obligation.
+[Discuss your distribution needs on WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20discuss%20regular%20Jakarta-Bandung%20distribution%20needs.) — free consultation, no obligation.

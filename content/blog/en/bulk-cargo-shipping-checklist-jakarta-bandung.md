@@ -138,4 +138,4 @@ If you ship in bulk on a regular basis, consider:
 
 ---
 
-Ready to ship bulk cargo between Jakarta and Bandung? [Contact Transit via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20menanyakan%20layanan%20pengiriman%20cargo%20bulk%20Jakarta-Bandung.) for a price quote and to schedule your shipment.
+Ready to ship bulk cargo between Jakarta and Bandung? [Contact Transit via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20bulk%20cargo%20shipping%20on%20the%20Jakarta-Bandung%20route.) for a price quote and to schedule your shipment.

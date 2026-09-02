@@ -90,4 +90,4 @@ The quality of customer service reflects a company's overall professionalism. A 
 
 Choosing the right Jakarta-Bandung freight service takes careful consideration. Don't be swayed by low prices alone — weigh experience, safety, on-time performance, and overall service quality together.
 
-If you're looking for a trusted freight partner for the Jakarta-Bandung route, **Transit** is ready to handle your business shipping needs with more than 25 years of experience. [Contact us via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20menanyakan%20layanan%20pengiriman%20barang.) for a free consultation and the best price quote.
+If you're looking for a trusted freight partner for the Jakarta-Bandung route, **Transit** is ready to handle your business shipping needs with more than 25 years of experience. [Contact us via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20your%20freight%20services.) for a free consultation and the best price quote.

@@ -124,4 +124,4 @@ While rare, delays can happen due to severe traffic, bad weather, or unexpected 
 
 ---
 
-Have a specific question about transit time for your shipment? [Contact us via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20menanyakan%20estimasi%20waktu%20pengiriman%20dari%20Jakarta%20ke%20Bandung.) — we'll give you an accurate estimate based on your specific needs.
+Have a specific question about transit time for your shipment? [Contact us via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20transit%20times%20from%20Jakarta%20to%20Bandung.) — we'll give you an accurate estimate based on your specific needs.

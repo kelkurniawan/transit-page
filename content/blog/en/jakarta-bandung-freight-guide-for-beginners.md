@@ -150,4 +150,4 @@ A: A professional logistics partner can provide an official invoice. Ask about t
 
 ---
 
-Ready to start your first shipment? [Contact Transit via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20baru%20pertama%20kali%20ingin%20menggunakan%20jasa%20ekspedisi%20Jakarta-Bandung%20dan%20ingin%20konsultasi.) — we're happy to walk you through the whole process, from start to finish.
+Ready to start your first shipment? [Contact Transit via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20this%20is%20my%20first%20time%20using%20a%20Jakarta-Bandung%20freight%20service%20and%20I%27d%20like%20some%20advice.) — we're happy to walk you through the whole process, from start to finish.

@@ -81,4 +81,4 @@ To make the most of these advantages, choosing the right land freight partner ma
 
 With more than 25 years of experience since 2001, Transit is a trusted land freight partner for the Jakarta-Bandung route, in both directions. We know every kilometer of this route and are committed to fast, safe, and on-time delivery.
 
-[**Contact us now** via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20menanyakan%20layanan%20pengiriman%20barang.) for a free consultation and the best price quote.
+[**Contact us now** via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20your%20freight%20services.) for a free consultation and the best price quote.
