@@ -1216,6 +1216,36 @@ section { padding: 80px 0; }
 }
 .blog-post-content a:hover { color: var(--navy); }
 
+/* Tabel artikel. Sebelumnya markdown tabel tidak pernah jadi <table> sama sekali
+   karena remark-gfm belum terpasang — ia tampil sebagai teks garis-pipa mentah,
+   jadi tidak pernah ada style-nya. display:block + overflow-x membuat tabel lebar
+   bisa digeser sendiri di layar sempit tanpa ikut menggeser badan halaman. */
+.blog-post-content table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    margin: 0 0 28px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+.blog-post-content thead { background: var(--gray-50); }
+.blog-post-content th {
+    text-align: left;
+    font-weight: 700;
+    color: var(--navy);
+    padding: 12px 16px;
+    border: 1px solid var(--gray-200);
+    white-space: nowrap;
+}
+.blog-post-content td {
+    padding: 12px 16px;
+    border: 1px solid var(--gray-200);
+    color: var(--gray-700);
+    vertical-align: top;
+}
+.blog-post-content tbody tr:nth-child(even) { background: var(--gray-50); }
+
 @media (max-width: 1024px) {
     .blog-grid { grid-template-columns: repeat(2, 1fr); }
 }
@@ -1228,6 +1258,8 @@ section { padding: 80px 0; }
     .blog-post { padding: 100px 20px 60px; }
     .blog-post h1 { font-size: 1.6rem; }
     .blog-post-content { font-size: 0.95rem; }
+    .blog-post-content table { font-size: 0.875rem; }
+    .blog-post-content th, .blog-post-content td { padding: 10px 12px; }
 }
 
 @media (max-width: 480px) {

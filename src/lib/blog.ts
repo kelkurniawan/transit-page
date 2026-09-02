@@ -3,6 +3,7 @@ import path from "path";
 import matter from "gray-matter";
 import { remark } from "remark";
 import html from "remark-html";
+import gfm from "remark-gfm";
 
 const contentRoot = path.join(process.cwd(), "content/blog");
 
@@ -76,7 +77,13 @@ export async function getPostBySlug(
   const { data, content: mdContent } = matter(
     fs.readFileSync(fullPath, "utf8")
   );
-  const processed = await remark().use(html).process(mdContent);
+  // remark sendiri hanya memahami CommonMark, yang TIDAK mencakup tabel —
+  // sintaks tabel GitHub Flavored Markdown butuh remark-gfm. Tanpa ini, tabel
+  // di artikel tampil sebagai teks garis-pipa mentah, bukan <table>.
+  const processed = await remark()
+    .use(gfm)
+    .use(html)
+    .process(mdContent);
 
   return {
     slug,
