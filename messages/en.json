@@ -1,138 +1,66 @@
 {
   "Nav": {
-    "about": "About Us",
+    "home": "Transit, go to home page",
+    "main": "Main",
     "services": "Services",
-    "route": "Routes",
-    "blog": "Blog",
+    "process": "How to ship",
+    "pools": "Our depots",
     "faq": "FAQ",
-    "contact": "Contact",
-    "quote": "Request a Quote",
-    "menu": "Menu",
-    "home": "Transit — Home",
+    "blog": "Blog",
+    "quote": "Request a quote",
+    "openMenu": "Open menu",
     "closeMenu": "Close menu"
   },
   "Footer": {
-    "tagline": "A trusted freight and goods transport service on the two-way Jakarta-Bandung route by land. Operating since 2001, serving the logistics and cargo shipping needs of businesses like yours.",
-    "navHeading": "Navigation",
-    "contactHeading": "Contact",
-    "headOffice": "Head Office: Jakarta Pusat, DKI Jakarta",
-    "branch": "Branch: Jl. Caringin No. 35-39, Kota Bandung",
-    "copyright": "© 2001 — 2026 Transit. All rights reserved.",
+    "heading": "Cargo that has to move tomorrow?",
+    "hours": "Monday to Saturday, 08:00 to 17:00 WIB (UTC+7)",
+    "navLabel": "Footer",
+    "links": {
+      "jakarta-bandung": "Jakarta to Bandung",
+      "bandung-jakarta": "Bandung to Jakarta",
+      "sewa-truk": "Truck hire"
+    },
+    "copyright": "© 2001 to 2026 Transit",
     "createdBy": "Created by"
   },
-  "CTA": {
-    "heading": "Ready to Ship Goods on Our Two-Way Jakarta-Bandung Route?",
-    "body": "Contact us now for a free consultation and get the best price quote for your business's freight and logistics needs.",
-    "whatsappCta": "Chat on WhatsApp Now",
-    "servicesCta": "View Services"
-  },
-  "Contact": {
-    "label": "Contact Us",
-    "title": "Transit Offices",
-    "intro": "Visit our office in Central Jakarta or reach us via WhatsApp for more information about our two-way Jakarta-Bandung freight and goods transport service.",
-    "headOfficeTitle": "Head Office — Jakarta",
-    "branchTitle": "Branch — Bandung",
-    "mapsLink": "View on Google Maps →",
-    "whatsappTitle": "WhatsApp",
-    "emailTitle": "Email",
-    "hoursTitle": "Operating Hours",
-    "hoursValue": "Monday — Saturday: 08:00 — 17:00 WIB",
-    "mapIframeTitleHQ": "Location of Transit Head Office in Central Jakarta",
-    "mapIframeTitleBranch": "Location of Transit Branch on Jl. Caringin, Bandung"
-  },
   "WhatsApp": {
-    "label": "Chat via WhatsApp",
     "floatLabel": "Chat with us",
     "floatAriaLabel": "Contact us via WhatsApp",
     "prefill": {
-      "hero": "Hi, I'd like to request a quote for regular shipments on the Jakarta–Bandung route.",
-      "navbar": "Hi, I'd like to request a freight quote.",
+      "hero": "Hi, I'd like to request a quote for regular shipments on the Jakarta Bandung route.",
       "mobileBar": "Hi, I'd like to request a freight quote.",
       "float": "Hi, I'd like to ask about your freight services.",
-      "cta": "Hi, I'd like to start shipping on the Jakarta–Bandung route. Could you send me a quote?",
-      "painGain": "Hi, I'm looking for a freight provider with a fixed schedule on the Jakarta–Bandung route.",
-      "contact": "Hi, I'm reaching out from the Contact page and would like to ask about your services.",
-      "footer": "Hi, I'd like to ask about Transit's freight services.",
+      "cta": "Hi, I'd like to start shipping on the Jakarta Bandung route. Could you send me a quote?",
       "blogPost": "Hi, I just read the article “{title}” on the Transit website and would like to ask about your freight services."
     }
   },
   "Hero": {
-    "badge": "Trusted Since 2001",
-    "titlePrefix": "Trusted",
-    "titleHighlight": "Jakarta — Bandung",
-    "titleSuffix": "Freight & Cargo Forwarding",
-    "subtitle": "Two-way freight between Jakarta and Bandung by land, on a fixed daily schedule. Trusted since 2001 by thousands of factories and distributors — on time, secure, and transparently priced from the start.",
-    "whatsappCta": "Get a Free Quote",
-    "servicesCta": "View Services",
-    "statYears": "Years in Operation",
-    "statClients": "Clients Served",
-    "statSupport": "Customer Support",
-    "imageAlt": "Transit freight truck hauling cargo by land on the two-way Jakarta-Bandung and Bandung-Jakarta route",
-    "twoWayAriaLabel": "two-way",
-    "onTimeStat": "99% On-Time",
-    "onTimeCaption": "Thousands of successful deliveries",
-    "trustConsultation": "Free consultation",
-    "trustNoHiddenFees": "No hidden fees",
-    "trustFastResponse": "Fast response"
+    "title": "Jakarta Bandung freight, both ways every day",
+    "subtitle": "Freight for factories and distributors. We pick up at your warehouse and deliver to the recipient's address.",
+    "imageAlt": "Three cargo trucks on a toll road with high-rise buildings behind them"
   },
   "About": {
-    "label": "About Us",
-    "title": "A Trusted Logistics Partner for Your Business",
-    "subtitle": "Transit is a freight forwarding and goods transport company that has served the Jakarta-Bandung route since 2001. With over two decades of experience in land transportation and logistics, we understand your business's need for efficient, safe, and reliable shipping. We handle a wide range of cargo — from industrial raw materials and manufactured goods to general merchandise — all delivered to the highest standards of safety and punctuality.",
-    "imageAlt": "Transit cargo warehouse for logistics and goods storage serving the Jakarta-Bandung shipping route",
-    "yearBadge": "Established",
-    "features": [
-      {
-        "title": "Safe & Secure",
-        "desc": "Your goods are protected at every stage of the shipping process"
-      },
-      {
-        "title": "On-Time",
-        "desc": "Consistent on-time delivery with a regular shipping schedule"
-      },
-      {
-        "title": "Professional Team",
-        "desc": "Experienced drivers trained in careful cargo handling"
-      },
-      {
-        "title": "Flexible Service",
-        "desc": "Tailored to your logistics needs and operational schedule"
-      }
-    ]
+    "text": "Since 2001 we have carried raw materials, finished goods and shop stock between Jakarta and Bandung. 99% of shipments arrive on time, 0% arrive damaged."
   },
   "Services": {
-    "label": "Our Services",
-    "title": "Freight Solutions for Every Business Need",
-    "subtitle": "We offer a range of freight forwarding and goods transport services by land on the Jakarta-Bandung route, tailored to your business's logistics needs.",
-    "items": [
-      {
-        "title": "Regular Cargo Transport",
-        "desc": "Regular shipping service on the Jakarta-Bandung route with a fixed daily schedule and competitive rates. Ideal for your business's routine shipping needs.",
-        "features": [
-          "Daily shipping schedule",
-          "1–2 business day estimate",
-          "Competitive rates"
-        ]
-      },
-      {
-        "title": "Express (Same-Day) Delivery",
-        "desc": "Need fast delivery? Our express service ensures your goods arrive at their destination the same day. Ideal for urgent shipments.",
-        "features": [
-          "Same-day arrival",
-          "Priority handling",
-          "For urgent shipments"
-        ]
-      },
-      {
-        "title": "Industrial & Manufacturing Cargo",
-        "desc": "A dedicated service for large-scale industrial cargo — factory raw materials, manufactured goods, machinery, textiles, and electronics.",
-        "features": [
-          "High volume & weight",
-          "Professional handling",
-          "Long-term B2B contracts"
-        ]
-      }
-    ]
+    "regular": {
+      "title": "Regular",
+      "time": "Arrives in 1 to 2 business days",
+      "desc": "Trucks leave every day on a fixed schedule, for routine shipments.",
+      "imageAlt": "Cargo truck driving on a West Java highway"
+    },
+    "express": {
+      "title": "Express",
+      "time": "Arrives the same day",
+      "desc": "Picked up in the morning, delivered by the afternoon or evening.",
+      "imageAlt": "Worker closing a fully loaded truck"
+    },
+    "industrial": {
+      "title": "Industrial cargo",
+      "time": "Fixed pickup schedule",
+      "desc": "Machinery, raw materials, textiles and electronics in large volumes, at rates based on your volume commitment.",
+      "imageAlt": "Container truck passing under a Jakarta flyover"
+    }
   },
   "Service": {
     "breadcrumbLabel": "Breadcrumb",
@@ -140,169 +68,71 @@
     "ctaButton": "Request a Quote on WhatsApp",
     "faqHeading": "Frequently Asked Questions"
   },
-  "WhyUs": {
-    "label": "Our Track Record",
-    "title": "Trusted by Hundreds of Businesses in Jakarta and Bandung",
-    "subtitle": "We're proud to be a trusted freight and logistics partner for factories, distributors, and companies along the Jakarta-Bandung corridor for over two decades.",
-    "items": [
-      {
-        "number": "25+",
-        "title": "Years of Experience",
-        "desc": "Operating since 2001 with a proven, consistent shipping track record"
-      },
-      {
-        "number": "99%",
-        "title": "On-Time",
-        "desc": "A consistent on-time delivery rate — goods arrive as scheduled"
-      },
-      {
-        "number": "1000+",
-        "title": "Satisfied Clients",
-        "desc": "Thousands of business customers who trust us with their shipments"
-      },
-      {
-        "number": "0%",
-        "title": "Cargo Damage",
-        "desc": "Full commitment to the safety and integrity of every shipment"
-      }
-    ]
-  },
-  "PainGain": {
-    "label": "Why Choose Transit",
-    "title": "Your Shipping Problems, Solved",
-    "subtitle": "Reliable Jakarta-Bandung shipping without the drama. Here's what you get when you trust Transit with your cargo.",
-    "ctaLabel": "Free Consultation via WhatsApp",
-    "items": [
-      {
-        "problem": "Frequently late?",
-        "title": "On-Time, Every Time",
-        "desc": "Fixed daily schedule. Your business operations stay uninterrupted."
-      },
-      {
-        "problem": "Damaged goods?",
-        "title": "Safe Delivery, Guaranteed",
-        "desc": "Handled by a professional team. A 25+ year track record of safe delivery."
-      },
-      {
-        "problem": "Hidden fees?",
-        "title": "Transparent Pricing",
-        "desc": "Clear rates upfront, no surprise charges. Savings for high-volume shipments."
-      },
-      {
-        "problem": "Hard to reach?",
-        "title": "Always Responsive",
-        "desc": "Real-time updates straight via WhatsApp. Easy to coordinate."
-      },
-      {
-        "problem": "Can't rely on them?",
-        "title": "Ready for the Long Term",
-        "desc": "Regular shipping contracts for your business's supply chain."
-      },
-      {
-        "problem": "High volume?",
-        "title": "Full Fleet Capacity",
-        "desc": "From small parcels to full truck loads (FTL). All handled."
-      }
-    ]
-  },
   "Process": {
-    "label": "How It Works",
-    "title": "A Simple, Fast Shipping Process",
-    "subtitle": "Just four simple steps to ship your goods through our freight service.",
+    "title": "One chat, then we pick up",
+    "imageAlt": "Workers loading boxes into a truck at a warehouse",
     "steps": [
       {
-        "title": "Contact Us",
-        "desc": "Chat via WhatsApp for a free consultation about your shipping needs"
+        "title": "Send the cargo details",
+        "desc": "Pickup point, destination, type of goods, number of packages and estimated weight."
       },
       {
-        "title": "Get a Quote",
-        "desc": "We provide the best cost estimate and shipping schedule based on your cargo type and volume"
+        "title": "Get your quote",
+        "desc": "A written cost breakdown before you agree."
       },
       {
-        "title": "Cargo Pickup",
-        "desc": "Our team picks up your goods directly at your location (door-to-door service) as scheduled"
+        "title": "We pick up",
+        "desc": "During your warehouse's operating hours."
       },
       {
-        "title": "Goods Arrive",
-        "desc": "Your goods arrive safely and on time at the destination address in Jakarta or Bandung"
+        "title": "We deliver",
+        "desc": "Your goods ride the intercity truck, then go from the destination depot to the recipient."
       }
     ]
   },
-  "Route": {
-    "label": "Shipping Route Coverage",
-    "title": "Jakarta, Tangerang, Serpong — Bandung City",
-    "subtitle": "Our main freight route connects Jakarta, Tangerang, and Serpong (BSD) with Bandung City by an efficient, secure land route. We offer two-way shipping — from Jakarta-Tangerang-Serpong to Bandung and back — covering the entire western Greater Jakarta area to Greater Bandung.",
-    "items": [
-      {
-        "title": "Pickup from Greater Jakarta & Bandung",
-        "desc": "We pick up goods from anywhere in Jakarta, Tangerang, Serpong, BSD, Bekasi, or from Greater Bandung"
-      },
-      {
-        "title": "Shipping by Land",
-        "desc": "A well-maintained truck fleet with experienced drivers on the Jakarta-Bandung route"
-      },
-      {
-        "title": "Delivery to Greater Bandung & Greater Jakarta",
-        "desc": "Direct delivery to the destination address, whether in Greater Bandung or back to the Greater Jakarta area"
-      }
-    ],
-    "jabodetabekChips": [
-      "Jakarta",
-      "Tangerang",
-      "Serpong",
-      "BSD",
-      "Bekasi"
-    ],
-    "jabodetabekLabel": "Greater Jakarta Area",
-    "bandungChips": [
-      "Bandung City",
-      "Bandung Regency",
-      "West Bandung"
-    ],
-    "bandungLabel": "Greater Bandung Area",
-    "mapAriaLabel": "Map of the two-way Jakarta–Bandung and Bandung–Jakarta shipping route, 150km distance",
-    "mapCaption": "By Land"
+  "Pools": {
+    "title": "Our depots in two cities",
+    "jakarta": {
+      "name": "Jakarta",
+      "address": "Head office, Jl. Krekot Bunder IV No.61, Pasar Baru, Central Jakarta",
+      "area": "Pickup and delivery in Jakarta, Tangerang, Serpong, BSD and Bekasi, including Cikarang, Cibitung and MM2100.",
+      "map": "Open the Jakarta depot in Google Maps",
+      "imageAlt": "High-rise skyline in Jakarta"
+    },
+    "bandung": {
+      "name": "Bandung",
+      "address": "Branch, Jl. Caringin No. 35-39, Bandung City",
+      "area": "Pickup and delivery in Bandung City, Bandung Regency, West Bandung and Cimahi.",
+      "map": "Open the Bandung depot in Google Maps",
+      "imageAlt": "Pasupati bridge in Bandung"
+    }
   },
   "FAQ": {
-    "label": "Common Questions",
-    "title": "Frequently Asked Questions (FAQ)",
-    "subtitle": "Find answers to frequently asked questions about our Jakarta-Bandung freight and goods transport services.",
+    "title": "Before you ship",
     "items": [
       {
-        "q": "How much does Jakarta-Bandung freight shipping cost?",
-        "a": "The cost of shipping on the Jakarta-Bandung route (both ways) varies depending on the type of goods, volume, and weight. We offer competitive rates for both regular and express shipping, whether from Jakarta to Bandung or the other way around. Contact us via WhatsApp to get the best price quote for your shipping needs."
+        "q": "How much does it cost?",
+        "a": "It depends on the type of goods, volume, weight, pickup point and destination. Send us the details on WhatsApp and we reply with a quote and its breakdown."
       },
       {
-        "q": "How long does shipping take on the Jakarta-Bandung route (both ways)?",
-        "a": "Regular shipping takes 1-2 business days, while our express service can deliver the same day depending on pickup time — this applies in both directions, whether from Jakarta to Bandung or the other way around. We run a fixed daily shipping schedule to make sure your goods arrive on time."
+        "q": "What goods can you carry?",
+        "a": "Raw materials, manufactured goods, electronics, textiles, machine spare parts, office equipment and general merchandise. For goods that need special handling, talk to us first."
       },
       {
-        "q": "What types of goods can be shipped?",
-        "a": "We handle a wide range of goods, including industrial raw materials, manufactured goods, electronics, textiles, machine spare parts, office equipment, and general merchandise. For goods requiring special handling, please consult with our team first."
+        "q": "Can you ship from Bandung to Jakarta?",
+        "a": "Yes. Trucks leave every day from both cities."
       },
       {
-        "q": "Do you offer pickup from the sender's location?",
-        "a": "Yes, we provide door-to-door pickup from your location in Jakarta, Tangerang, Serpong (BSD), Bekasi, or from Greater Bandung. Our team picks up your goods according to the agreed schedule and delivers them directly to the destination address — whether that's Bandung City and the surrounding area, or back to the Greater Jakarta area."
+        "q": "Can you ship from Bandung to Bekasi or Tangerang?",
+        "a": "Yes. Your goods ride the Bandung to Jakarta truck, then are delivered to Bekasi or Tangerang from the Jakarta depot."
       },
       {
-        "q": "Does Transit ship from Tangerang and Serpong (BSD) to Bandung?",
-        "a": "Yes, our pickup coverage includes Jakarta, Tangerang, and Serpong (BSD), and the surrounding areas. Your goods are picked up directly from your location and shipped to Bandung City and Greater Bandung by land. This service runs both ways, from Tangerang-Serpong to Bandung and back."
+        "q": "How are goods protected on the way?",
+        "a": "An experienced team packs and loads your goods before the truck leaves."
       },
       {
-        "q": "How do you guarantee the safety of goods during shipping?",
-        "a": "The safety of your goods is our top priority. Every shipment is handled by an experienced, professional team. Goods are packed and loaded to a high safety standard. Our truck fleet is well-maintained and properly secured. With over 25 years of experience, we have an excellent track record for shipping safety."
-      },
-      {
-        "q": "Can you ship goods from Bandung to Jakarta?",
-        "a": "Yes, we offer two-way shipping: from Jakarta-Tangerang-Serpong to Bandung and back. Our route covers Jakarta, Tangerang, Serpong (BSD), through to Bandung City and Greater Bandung. Contact us for more information on schedules and rates."
-      },
-      {
-        "q": "Does Transit serve business (B2B) shipping?",
-        "a": "Yes, B2B is our core service — covering the logistics needs of factories, manufacturing companies, distributors, and other businesses. We offer regular shipping contracts with fixed schedules, special rates for high volumes, and service tailored to your business's operational needs."
-      },
-      {
-        "q": "How long has Transit been in operation?",
-        "a": "Transit has been operating since 2001, making us one of the most experienced land freight companies on the Jakarta-Bandung route. With over 25 years of experience, we understand the ins and outs of logistics and shipping in the Jakarta-Bandung corridor."
+        "q": "Do you offer contracts for routine shipments?",
+        "a": "Yes. A contract covers a fixed pickup schedule, allocated trucks, rates based on your volume commitment, and a monthly summary."
       }
     ]
   },
@@ -313,7 +143,7 @@
     "empty": "Articles coming soon. Stay tuned for tips and information about Jakarta-Bandung freight shipping.",
     "breadcrumbHome": "Home",
     "breadcrumbBlog": "Blog",
-    "ctaHeading": "Need a trusted Jakarta–Bandung freight service?",
+    "ctaHeading": "Need a trusted Jakarta Bandung freight service?",
     "ctaBody": "Get a free consultation and the best price quote for your business shipping needs.",
     "ctaButton": "Chat via WhatsApp",
     "relatedHeading": "More Articles",
@@ -337,7 +167,7 @@
     ],
     "ogTitle": "Transit — Freight Forwarding Jakarta Bandung Since 2001",
     "ogDescription": "Trusted trucking service on the Jakarta-Bandung route. Fast, on-time, and secure shipping for your business needs.",
-    "ogImageAlt": "Transit — Freight Forwarding & Trucking Jakarta-Bandung",
+    "ogImageAlt": "Transit, Jakarta Bandung freight service",
     "twitterTitle": "Transit — Freight Forwarding Jakarta Bandung",
     "twitterDescription": "Trusted freight forwarding and trucking service on the Jakarta-Bandung route since 2001.",
     "home": {

@@ -9,6 +9,10 @@ All notable changes to the Transit website project.
 Perubahan yang sudah diimplementasikan tapi belum di-deploy ke production.
 
 ### Added
+- **Redesign beranda berbasis foto (ID + EN)**: header putih, hero foto truk, tiga layanan
+  dengan foto, langkah pemesanan, dua pool, FAQ, dan CTA penutup di footer. Section WhyUs,
+  PainGain, Route, CTA, dan Contact dihapus beserta teks dan CSS-nya. Anchor `/#rute` dan
+  `/#kontak` tetap berfungsi. `og-image.jpg` dibuat ulang dengan domain yang benar.
 - **Website dwibahasa (Bahasa Indonesia + English)** via `next-intl`:
   - Seluruh rute dipindah ke `src/app/[locale]/`; `globals.css` dan `sitemap.ts` tetap
     di root `src/app/`.

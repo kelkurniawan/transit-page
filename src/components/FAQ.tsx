@@ -6,41 +6,32 @@ import { useTranslations } from "next-intl";
 export default function FAQ() {
   const t = useTranslations("FAQ");
   const faqs = t.raw("items") as Array<{ q: string; a: string }>;
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
     <section className="faq" id="faq">
-      <div className="container">
-        <div className="section-header fade-in">
-          <div className="section-label">{t("label")}</div>
-          <h2 className="section-title">{t("title")}</h2>
-          <p className="section-subtitle">
-            {t("subtitle")}
-          </p>
-        </div>
-        <div className="faq-grid">
-          {faqs.map((faq, i) => (
-            <div key={i} className={`faq-item${openIndex === i ? " active" : ""}`}>
+      <h2>{t("title")}</h2>
+      {faqs.map((faq, i) => {
+        const open = openIndex === i;
+        return (
+          <div className="faq-item" key={faq.q}>
+            <h3>
               <button
-                className="faq-question"
-                onClick={() => setOpenIndex(openIndex === i ? null : i)}
-                aria-expanded={openIndex === i}
+                type="button"
+                aria-expanded={open}
+                aria-controls={`faq-${i}`}
+                onClick={() => setOpenIndex(open ? null : i)}
               >
-                {faq.q}
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                  <path d="M6 9l6 6 6-6" />
+                <span>{faq.q}</span>
+                <svg width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
+                  <path d={open ? "M3 11h16" : "M3 11h16M11 3v16"} />
                 </svg>
               </button>
-              <div
-                className="faq-answer"
-                style={{ maxHeight: openIndex === i ? "300px" : "0" }}
-              >
-                <div className="faq-answer-inner">{faq.a}</div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
+            </h3>
+            <p id={`faq-${i}`} hidden={!open}>{faq.a}</p>
+          </div>
+        );
+      })}
     </section>
   );
 }

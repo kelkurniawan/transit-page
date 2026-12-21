@@ -1,7 +1,6 @@
 import { useLocale, useTranslations } from "next-intl";
 import { waLink } from "@/lib/whatsapp";
 import { Link } from "@/i18n/navigation";
-import LogoIcon from "./icons/LogoIcon";
 import { getAllServices, servicePath } from "@/lib/services";
 
 /**
@@ -49,71 +48,36 @@ export default function Footer() {
   const tNav = useTranslations("Nav");
   const tWa = useTranslations("WhatsApp");
   const locale = useLocale();
-  const services = getAllServices(locale);
 
   return (
     <footer className="footer">
       <div className="container">
-        <div className="footer-top">
-          <div className="footer-brand">
-            <Link href="/" className="logo" aria-label={tNav("home")}>
-              <LogoIcon className="logo-icon" />
-              <div className="logo-text" style={{ color: "white" }}>TRANSIT</div>
-            </Link>
-            <p>
-              {t("tagline")}
-            </p>
-          </div>
-          <div>
-            <h4>{t("navHeading")}</h4>
-            <ul className="footer-links">
-              <li><Link href="/#tentang">{tNav("about")}</Link></li>
-              <li><Link href="/#layanan">{tNav("services")}</Link></li>
-              <li><Link href="/#rute">{tNav("route")}</Link></li>
-              <li><Link href="/#faq">{tNav("faq")}</Link></li>
-              <li><Link href="/#kontak">{tNav("contact")}</Link></li>
-              <li><Link href="/blog">{tNav("blog")}</Link></li>
-            </ul>
-          </div>
-          <div>
-            <h4>{tNav("services")}</h4>
-            <ul className="footer-links">
-              {services.map((s) => (
-                <li key={s.key}>
-                  <Link href={servicePath(locale, s.key)!}>{s.serviceName}</Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h4>{t("contactHeading")}</h4>
-            <ul className="footer-links">
-              <li>
-                <a href={waLink(tWa("prefill.footer"))} target="_blank" rel="noopener noreferrer">
-                  {tWa("label")}
-                </a>
-              </li>
-              <li>
-                <a href="mailto:transitmegaraja@gmail.com">
-                  transitmegaraja@gmail.com
-                </a>
-              </li>
-              <li>{t("headOffice")}</li>
-              <li>{t("branch")}</li>
-            </ul>
-          </div>
+        <div className="footer-cta">
+          <p>{t("heading")}</p>
+          <a
+            href={waLink(tWa("prefill.cta"))}
+            className="btn btn-primary btn-lg"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {tNav("quote")}
+          </a>
         </div>
         <div className="footer-bottom">
-          <p>{t("copyright")}</p>
-          <p className="footer-credit">
-            <span className="footer-credit-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <polyline points="16 18 22 12 16 6" />
-                <polyline points="8 6 2 12 8 18" />
-              </svg>
-            </span>
-            {t("createdBy")} <span className="footer-credit-name">kelkurniawan</span>
-          </p>
+          <div>
+            <p>{t("hours")}</p>
+            <a href="mailto:transitmegaraja@gmail.com">transitmegaraja@gmail.com</a>
+          </div>
+          <nav className="footer-links" aria-label={t("navLabel")}>
+            {getAllServices(locale).map((s) => (
+              <Link href={servicePath(locale, s.key)!} key={s.key}>{t(`links.${s.key}`)}</Link>
+            ))}
+            <Link href="/blog">{tNav("blog")}</Link>
+          </nav>
+          <div>
+            <p>{t("copyright")}</p>
+            <p>{t("createdBy")} kelkurniawan</p>
+          </div>
           {SOCIAL_LINKS.some((s) => s.url) ? (
             <div className="footer-social">
               {SOCIAL_LINKS.filter((s) => s.url).map((s) => (
