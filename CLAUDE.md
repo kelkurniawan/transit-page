@@ -72,21 +72,17 @@ transit/
 │   │   ├── globals.css         # All CSS (single file, no Tailwind) — stays at app root
 │   │   └── sitemap.ts          # Dynamic sitemap, both locales — stays at app root
 │   ├── components/
-│   │   ├── Navbar.tsx          # Fixed nav + mobile hamburger (client)
-│   │   ├── Hero.tsx            # Hero section
-│   │   ├── About.tsx           # About section
-│   │   ├── Services.tsx        # 3 service cards
-│   │   ├── WhyUs.tsx           # 4 stats cards
-│   │   ├── PainGain.tsx        # Pain/gain comparison (problems vs Transit)
-│   │   ├── Process.tsx         # 4-step process
-│   │   ├── Route.tsx           # Two-way Jakarta⇄Bandung route info
-│   │   ├── FAQ.tsx             # Accordion FAQ (client)
-│   │   ├── CTA.tsx             # Call to action
-│   │   ├── Contact.tsx         # Contact + Google Maps
-│   │   ├── Footer.tsx          # Footer with social links
-│   │   ├── WhatsAppFloat.tsx   # Floating WA button (bottom-right)
+│   │   ├── Navbar.tsx          # Fixed white header + mobile menu (client)
+│   │   ├── Hero.tsx            # #hero, full-width truck photo + quote CTA
+│   │   ├── About.tsx           # #tentang, one statement (99% on time, 0% damage)
+│   │   ├── Services.tsx        # #layanan, 3 services with photos
+│   │   ├── Process.tsx         # #proses, 4 ordering steps
+│   │   ├── Pools.tsx           # #kontak / #rute, Jakarta and Bandung depots
+│   │   ├── FAQ.tsx             # #faq, accordion (client)
+│   │   ├── Footer.tsx          # Closing CTA, hours, email, service links
+│   │   ├── MobileCTABar.tsx    # Sticky quote button (≤768px, all pages)
+│   │   ├── WhatsAppFloat.tsx   # Floating WA button (blog + service pages, >768px)
 │   │   ├── LanguageSwitcher.tsx # ID/EN toggle (optional slugMap on article pages)
-│   │   ├── FadeInObserver.tsx  # IntersectionObserver fade-in (client)
 │   │   └── icons/
 │   │       ├── LogoIcon.tsx    # SVG "T" arrow logo (currentColor)
 │   │       └── WhatsAppIcon.tsx
@@ -106,10 +102,7 @@ transit/
 │       ├── id/                 # Indonesian articles (.md) — 14 files
 │       └── en/                 # English articles (.md) — 14 files, paired via translationKey
 ├── public/
-│   ├── images/                 # Self-hosted photos (Unsplash, free license)
-│   │   ├── hero-truck.jpg
-│   │   ├── about-warehouse.jpg
-│   │   └── og-image.jpg
+│   ├── images/                 # Self-hosted stock photos (free license) + og-image.jpg
 │   ├── robots.txt
 │   └── favicon.svg
 ├── CLAUDE.md                   # This file

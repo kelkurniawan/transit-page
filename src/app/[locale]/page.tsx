@@ -4,17 +4,11 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Services from "@/components/Services";
-import WhyUs from "@/components/WhyUs";
-import PainGain from "@/components/PainGain";
 import Process from "@/components/Process";
-import Route from "@/components/Route";
+import Pools from "@/components/Pools";
 import FAQ from "@/components/FAQ";
-import CTA from "@/components/CTA";
-import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
-import WhatsAppFloat from "@/components/WhatsAppFloat";
 import MobileCTABar from "@/components/MobileCTABar";
-import FadeInObserver from "@/components/FadeInObserver";
 
 export async function generateMetadata({
   params,
@@ -65,18 +59,12 @@ export default async function Home({
         <Hero />
         <About />
         <Services />
-        <WhyUs />
-        <PainGain />
         <Process />
-        <Route />
+        <Pools />
         <FAQ />
-        <CTA />
-        <Contact />
       </main>
       <Footer />
-      <WhatsAppFloat />
       <MobileCTABar />
-      <FadeInObserver />
     </>
   );
 }

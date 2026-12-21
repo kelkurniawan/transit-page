@@ -199,11 +199,6 @@ export default async function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
         />
-        {/* .fade-in mulai dari opacity:0 dan hanya dibuka oleh IntersectionObserver.
-            Tanpa JS seluruh konten tak terlihat. */}
-        <noscript>
-          <style>{`.fade-in { opacity: 1 !important; transform: none !important; }`}</style>
-        </noscript>
       </head>
       <body suppressHydrationWarning>
         <div className="page-loader" aria-hidden="true">
