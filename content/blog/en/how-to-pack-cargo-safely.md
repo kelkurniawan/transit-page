@@ -8,7 +8,7 @@ tag: "Packing Tips"
 
 ## Why Correct Packing Matters So Much
 
-Many cases of cargo damage in transit aren't caused by driver negligence or road conditions — they come down to **inadequate packing**. It's a fact shippers often overlook.
+Many cases of cargo damage in transit aren't caused by driver negligence or road conditions. They come down to **inadequate packing**. It's a fact shippers often overlook.
 
 In land shipping, goods pass through a range of conditions:
 
@@ -27,7 +27,7 @@ Before getting into technique, understand three basic principles:
 
 **1. Protect:** Goods need to be shielded from impact, pressure, and vibration.
 
-**2. Contain:** The contents shouldn't be able to move inside the packaging. Empty space inside a box is the enemy — fill it with cushioning material.
+**2. Contain:** The contents shouldn't be able to move inside the packaging. Empty space inside a box is the enemy. Fill it with cushioning material.
 
 **3. Inform:** Packaging needs clear labeling: destination, contents, handling instructions (fragile, this side up, do not stack, etc.).
 
@@ -35,23 +35,23 @@ Before getting into technique, understand three basic principles:
 
 ### For Fragile Items
 
-**Bubble wrap** — the best protection for breakable items like ceramics, glass, and electronics. Wrap each item individually, and make sure no part is left uncovered.
+**Bubble wrap**: the best protection for breakable items like ceramics, glass, and electronics. Wrap each item individually, and make sure no part is left uncovered.
 
-**Foam packaging** — for electronics or precision instruments. Foam cut to match the shape of the item gives the best protection.
+**Foam packaging**: for electronics or precision instruments. Foam cut to match the shape of the item gives the best protection.
 
-**Styrofoam** — suited to items with a specific shape, or bulk shipments that need lightweight but sturdy protection.
+**Styrofoam**: suited to items with a specific shape, or bulk shipments that need lightweight but sturdy protection.
 
 ### For Heavy or Industrial Goods
 
-**Wooden crates** — for heavy industrial goods like machinery, large components, or metal parts. Wooden crates provide strong structural protection and are easy to move with a forklift.
+**Wooden crates**: for heavy industrial goods like machinery, large components, or metal parts. Wooden crates provide strong structural protection and are easy to move with a forklift.
 
-**Wooden pallets** — the industry standard for cargo shipping. They make forklift loading easier, protect goods from the ground and moisture, and simplify weight calculations.
+**Wooden pallets**: the industry standard for cargo shipping. They make forklift loading easier, protect goods from the ground and moisture, and simplify weight calculations.
 
 ### For General Goods
 
-**Double-wall cardboard boxes** — for general cargo. Always use double-wall (not single-wall) cardboard for long-distance shipping like Jakarta-Bandung.
+**Double-wall cardboard boxes**: for general cargo. Always use double-wall (not single-wall) cardboard for long-distance shipping like Jakarta-Bandung.
 
-**Stretch wrap** — for wrapping pallets and keeping every item from shifting against the others.
+**Stretch wrap**: for wrapping pallets and keeping every item from shifting against the others.
 
 ## Step-by-Step Packing Instructions
 
@@ -68,7 +68,7 @@ For every item going into a single box, protect it individually before placing i
 
 ### Step 3: Fill Empty Space
 
-Use bubble wrap, crumpled newspaper, air pillows, or foam offcuts to fill empty space inside the box. **Shake the box once it's packed** — if you can still hear things shifting, add more filler material.
+Use bubble wrap, crumpled newspaper, air pillows, or foam offcuts to fill empty space inside the box. **Shake the box once it's packed**. If you can still hear things shifting, add more filler material.
 
 ### Step 4: Seal and Reinforce With Tape
 
@@ -79,7 +79,7 @@ Seal every seam of the box with **packing tape (heavy-duty brown tape)**, not or
 For bulk shipments:
 
 - Place heavier items at the bottom, lighter items on top
-- Stack neatly and stably — nothing should overhang the edge of the pallet
+- Stack neatly and stably: nothing should overhang the edge of the pallet
 - Wrap the whole stack with at least 3–4 layers of stretch film
 - Make sure the pallet doesn't wobble when moved
 
@@ -130,4 +130,4 @@ Document the condition of your goods before shipping (photos before and after pa
 
 ---
 
-Have questions about the best way to pack your goods for Jakarta-Bandung shipping? [Ask us directly on WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20packing%20goods%20for%20Jakarta-Bandung%20cargo%20shipping.) — our team is ready to help.
+Have questions about the best way to pack your goods for Jakarta-Bandung shipping? [Ask us directly on WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20packing%20goods%20for%20Jakarta-Bandung%20cargo%20shipping.). Our team is ready to help.

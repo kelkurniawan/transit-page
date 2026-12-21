@@ -77,7 +77,7 @@ const id: ServiceContent[] = [
     h1: "Jasa Ekspedisi Jakarta ke Bandung untuk Kebutuhan Bisnis",
     lead:
       "Angkutan barang darat dari Jakarta, Tangerang, Serpong, BSD, dan Bekasi menuju Bandung Raya. Jadwal harian, pickup dari gudang Anda, antar sampai alamat penerima.",
-    metaTitle: "Jasa Ekspedisi Jakarta Bandung — Angkutan Barang B2B",
+    metaTitle: "Jasa Ekspedisi Jakarta Bandung: Angkutan Barang B2B",
     metaDescription:
       "Jasa ekspedisi dan angkutan barang Jakarta ke Bandung untuk pabrik dan distributor. Layanan reguler, ekspres, dan kontrak. Pickup dari Jakarta, Tangerang, Serpong, BSD, dan Bekasi.",
     serviceName: "Jasa Ekspedisi Jakarta ke Bandung",
@@ -87,7 +87,7 @@ const id: ServiceContent[] = [
         heading: "Untuk Siapa Layanan Ini",
         body: [
           "Kami menangani pengiriman barang antar bisnis, bukan paket satuan. Pelanggan kami umumnya pabrik yang mengirim produk jadi ke distributor Bandung, distributor yang memasok toko dan reseller di Bandung Raya, serta perusahaan yang memindahkan bahan baku dan komponen antar lokasi produksi.",
-          "Kalau volume kiriman Anda dihitung dalam koli, palet, atau truk — bukan dalam butir kiriman — layanan ini memang dirancang untuk itu.",
+          "Kalau volume kiriman Anda dihitung dalam koli, palet, atau truk (bukan dalam butir kiriman), layanan ini memang dirancang untuk itu.",
         ],
       },
       {
@@ -113,9 +113,9 @@ const id: ServiceContent[] = [
       {
         heading: "Pilihan Layanan",
         bullets: [
-          "**Reguler** — jadwal harian, estimasi 1–2 hari kerja. Untuk pengiriman rutin dengan tenggat yang tidak ketat.",
-          "**Ekspres** — same day, pickup pagi tiba sore atau malam. Untuk kiriman mendesak.",
-          "**Kontrak** — jadwal pickup tetap, armada dialokasikan, tarif dinegosiasikan berdasarkan komitmen volume, plus rekap bulanan.",
+          "**Reguler**: jadwal harian, estimasi 1–2 hari kerja. Untuk pengiriman rutin dengan tenggat yang tidak ketat.",
+          "**Ekspres**: same day, pickup pagi tiba sore atau malam. Untuk kiriman mendesak.",
+          "**Kontrak**: jadwal pickup tetap, armada dialokasikan, tarif dinegosiasikan berdasarkan komitmen volume, plus rekap bulanan.",
         ],
       },
       {
@@ -157,7 +157,7 @@ const id: ServiceContent[] = [
     h1: "Jasa Ekspedisi Bandung ke Jakarta",
     lead:
       "Jalur utama kami berjalan dua arah setiap hari. Keberangkatan dari Bandung punya jadwal tetap dan armada yang sudah dialokasikan, bukan sekadar muatan balik.",
-    metaTitle: "Jasa Ekspedisi Bandung Jakarta — Cargo Dua Arah",
+    metaTitle: "Jasa Ekspedisi Bandung Jakarta: Cargo Dua Arah",
     metaDescription:
       "Jasa ekspedisi dan cargo dari Bandung ke Jakarta dengan jadwal harian. Pickup dari Kota Bandung, Kabupaten Bandung, Bandung Barat, dan Cimahi. Antar sampai Jakarta, Tangerang, BSD, dan Bekasi.",
     serviceName: "Jasa Ekspedisi Bandung ke Jakarta",
@@ -226,7 +226,7 @@ const id: ServiceContent[] = [
     h1: "Sewa Truk Jakarta-Bandung",
     lead:
       "Satu truk penuh untuk kiriman Anda sendiri, tanpa dicampur muatan pihak lain. Tersedia berbagai kelas kendaraan, dua arah Jakarta ⇄ Bandung.",
-    metaTitle: "Sewa Truk Jakarta Bandung — CDE, CDD, Fuso, Tronton",
+    metaTitle: "Sewa Truk Jakarta Bandung: CDE, CDD, Fuso, Tronton",
     metaDescription:
       "Sewa truk untuk pengiriman Jakarta-Bandung dua arah. Pilihan CDE, CDD, Fuso, tronton, dan wingbox. Muatan tidak dicampur, jadwal pasti, langsung gudang ke gudang.",
     serviceName: "Sewa Truk Jakarta-Bandung",
@@ -250,11 +250,11 @@ const id: ServiceContent[] = [
           "Angka di bawah ini kisaran yang lazim di industri. Dimensi bak berbeda antar karoseri dan antar tahun pembuatan, jadi konfirmasikan angka pastinya saat memesan.",
         ],
         bullets: [
-          "**CDE (engkel)** — sekitar 2–2,5 ton. Paling gesit untuk gang sempit dan alamat yang sulit dijangkau.",
-          "**CDD** — sekitar 4–5 ton. Titik temu antara kapasitas dan akses, paling sering dipakai untuk kiriman B2B rutin.",
-          "**Fuso** — sekitar 7–8 ton. Sudah masuk kategori truk besar, pastikan area bongkar di tujuan memadai.",
-          "**Tronton** — sekitar 12–15 ton. Untuk muatan besar sekali angkut, perlu ruang manuver di kedua lokasi.",
-          "**Wingbox** — bukan kelas kapasitas melainkan jenis bak, terbuka penuh di kedua sisi. Menghemat waktu kalau bongkar muat pakai forklift dari samping.",
+          "**CDE (engkel)**: sekitar 2–2,5 ton. Paling gesit untuk gang sempit dan alamat yang sulit dijangkau.",
+          "**CDD**: sekitar 4–5 ton. Titik temu antara kapasitas dan akses, paling sering dipakai untuk kiriman B2B rutin.",
+          "**Fuso**: sekitar 7–8 ton. Sudah masuk kategori truk besar, pastikan area bongkar di tujuan memadai.",
+          "**Tronton**: sekitar 12–15 ton. Untuk muatan besar sekali angkut, perlu ruang manuver di kedua lokasi.",
+          "**Wingbox**: bukan kelas kapasitas melainkan jenis bak, terbuka penuh di kedua sisi. Menghemat waktu kalau bongkar muat pakai forklift dari samping.",
         ],
       },
       {
@@ -275,7 +275,7 @@ const id: ServiceContent[] = [
     faq: [
       {
         q: "Ukuran truk mana yang saya butuhkan?",
-        a: "Hitung volumenya dulu, jangan hanya beratnya — truk lebih sering penuh secara volume sebelum mencapai batas beratnya. Ukur panjang × lebar × tinggi tiap jenis koli, kalikan jumlahnya, lalu tambahkan 15–20% untuk celah antar tumpukan. Kirimkan angkanya ke kami dan tim kami bantu menentukan kelas yang paling efisien.",
+        a: "Hitung volumenya dulu, jangan hanya beratnya. Truk lebih sering penuh secara volume sebelum mencapai batas beratnya. Ukur panjang × lebar × tinggi tiap jenis koli, kalikan jumlahnya, lalu tambahkan 15–20% untuk celah antar tumpukan. Kirimkan angkanya ke kami dan tim kami bantu menentukan kelas yang paling efisien.",
       },
       {
         q: "Apakah tarifnya sudah termasuk sopir dan BBM?",
@@ -302,7 +302,7 @@ const en: ServiceContent[] = [
     h1: "Jakarta to Bandung Freight Services for Business",
     lead:
       "Road freight from Jakarta, Tangerang, Serpong, BSD, and Bekasi into Greater Bandung. Daily schedule, collection from your warehouse, delivery to the recipient's address.",
-    metaTitle: "Jakarta Bandung Freight Service — B2B Road Transport",
+    metaTitle: "Jakarta Bandung Freight Service: B2B Road Transport",
     metaDescription:
       "Freight and cargo services from Jakarta to Bandung for factories and distributors. Regular, express, and contract options. Pickup across Jakarta, Tangerang, Serpong, BSD, and Bekasi.",
     serviceName: "Jakarta to Bandung Freight Service",
@@ -338,9 +338,9 @@ const en: ServiceContent[] = [
       {
         heading: "Service Options",
         bullets: [
-          "**Regular** — daily schedule, 1–2 business days. For recurring shipments without tight deadlines.",
-          "**Express** — same day, morning pickup and afternoon or evening arrival. For urgent consignments.",
-          "**Contract** — fixed pickup slots, allocated vehicles, rates negotiated against volume commitment, plus a monthly summary.",
+          "**Regular**: daily schedule, 1–2 business days. For recurring shipments without tight deadlines.",
+          "**Express**: same day, morning pickup and afternoon or evening arrival. For urgent consignments.",
+          "**Contract**: fixed pickup slots, allocated vehicles, rates negotiated against volume commitment, plus a monthly summary.",
         ],
       },
       {
@@ -382,7 +382,7 @@ const en: ServiceContent[] = [
     h1: "Bandung to Jakarta Freight Services",
     lead:
       "Our line-haul runs both ways, every day. Departures from Bandung have a fixed schedule and vehicles already allocated to them, rather than being treated as backhaul.",
-    metaTitle: "Bandung Jakarta Freight Service — Two-Way Cargo",
+    metaTitle: "Bandung Jakarta Freight Service: Two-Way Cargo",
     metaDescription:
       "Freight and cargo from Bandung to Jakarta on a daily schedule. Pickup across Bandung City, Bandung Regency, West Bandung, and Cimahi. Delivery to Jakarta, Tangerang, BSD, and Bekasi.",
     serviceName: "Bandung to Jakarta Freight Service",
@@ -449,7 +449,7 @@ const en: ServiceContent[] = [
     h1: "Truck Hire Jakarta-Bandung",
     lead:
       "A full truck for your shipment alone, not mixed with anyone else's freight. A range of vehicle classes, both directions on the Jakarta ⇄ Bandung route.",
-    metaTitle: "Truck Hire Jakarta Bandung — CDE, CDD, Fuso, Tronton",
+    metaTitle: "Truck Hire Jakarta Bandung: CDE, CDD, Fuso, Tronton",
     metaDescription:
       "Truck hire for Jakarta-Bandung shipments in both directions. CDE, CDD, Fuso, tronton, and wingbox options. Freight kept separate, fixed schedule, warehouse to warehouse.",
     serviceName: "Truck Hire Jakarta-Bandung",
@@ -473,11 +473,11 @@ const en: ServiceContent[] = [
           "The figures below are typical industry ranges. Bed dimensions vary between body builders and model years, so confirm exact numbers when booking.",
         ],
         bullets: [
-          "**CDE (single-axle)** — around 2–2.5 tonnes. The nimble option for narrow lanes and awkward addresses.",
-          "**CDD** — around 4–5 tonnes. The sweet spot between capacity and access, and the one most used for recurring B2B freight.",
-          "**Fuso** — around 7–8 tonnes. Firmly a large truck, so confirm the unloading area at the destination can take it.",
-          "**Tronton** — around 12–15 tonnes. For moving a lot in one go; needs manoeuvring room at both ends.",
-          "**Wingbox** — not a capacity class but a body type, opening fully on both sides. Saves real time when loading with a forklift from the side.",
+          "**CDE (single-axle)**: around 2–2.5 tonnes. The nimble option for narrow lanes and awkward addresses.",
+          "**CDD**: around 4–5 tonnes. The sweet spot between capacity and access, and the one most used for recurring B2B freight.",
+          "**Fuso**: around 7–8 tonnes. Firmly a large truck, so confirm the unloading area at the destination can take it.",
+          "**Tronton**: around 12–15 tonnes. For moving a lot in one go; needs manoeuvring room at both ends.",
+          "**Wingbox**: not a capacity class but a body type, opening fully on both sides. Saves real time when loading with a forklift from the side.",
         ],
       },
       {
@@ -498,7 +498,7 @@ const en: ServiceContent[] = [
     faq: [
       {
         q: "Which truck size do I need?",
-        a: "Work out the volume first, not just the weight — a truck fills up by volume long before it hits its weight limit. Measure length × width × height for each package type, multiply by quantity, then add 15–20% for gaps between stacks. Send us the numbers and we'll help pick the most efficient class.",
+        a: "Work out the volume first, not just the weight. A truck fills up by volume long before it hits its weight limit. Measure length × width × height for each package type, multiply by quantity, then add 15–20% for gaps between stacks. Send us the numbers and we'll help pick the most efficient class.",
       },
       {
         q: "Does the rate include the driver and fuel?",

@@ -60,7 +60,7 @@ Hujan lebat, khususnya di sekitar kawasan Purwakarta dan Cipularang yang rentan 
 
 ### Layanan Reguler (Paling Populer)
 
-Layanan reguler cocok untuk pengiriman yang tidak ada urgensi ekstrem — pengiriman bahan baku yang sudah direncanakan, restok gudang rutin, atau distribusi produk standar.
+Layanan reguler cocok untuk pengiriman yang tidak ada urgensi ekstrem: pengiriman bahan baku yang sudah direncanakan, restok gudang rutin, atau distribusi produk standar.
 
 **Timeline:**
 - **Hari H:** Konfirmasi order dan jadwal pickup
@@ -71,7 +71,7 @@ Layanan reguler cocok untuk pengiriman yang tidak ada urgensi ekstrem — pengir
 
 ### Layanan Ekspres Same-Day
 
-Untuk kebutuhan darurat — misalnya komponen yang dibutuhkan segera oleh pabrik, atau barang yang harus ada di Bandung hari ini juga.
+Untuk kebutuhan darurat, misalnya komponen yang dibutuhkan segera oleh pabrik, atau barang yang harus ada di Bandung hari ini juga.
 
 **Timeline:**
 - **Pagi:** Pickup dilakukan pagi hari (sebelum 10:00)
@@ -80,7 +80,7 @@ Untuk kebutuhan darurat — misalnya komponen yang dibutuhkan segera oleh pabrik
 
 ### Layanan Next Day
 
-Tengah antara reguler dan ekspres — lebih terjamin daripada reguler, lebih ekonomis daripada same-day.
+Tengah antara reguler dan ekspres, lebih terjamin daripada reguler, lebih ekonomis daripada same-day.
 
 **Timeline:**
 - **Hari H (sore/malam):** Pickup dan proses loading
@@ -112,7 +112,7 @@ Jika ada deadline spesifik ("barang HARUS ada di Bandung sebelum Selasa jam 08:0
 
 ### Pilih Layanan yang Sesuai
 
-Jangan memesan layanan reguler jika Anda butuh barang besok. Layanan reguler memberikan estimasi 1-2 hari kerja — itu artinya di hari ke-2, bukan pasti hari ke-1. Jika ada urgensi, pilih ekspres.
+Jangan memesan layanan reguler jika Anda butuh barang besok. Layanan reguler memberikan estimasi 1-2 hari kerja. Itu artinya di hari ke-2, bukan pasti hari ke-1. Jika ada urgensi, pilih ekspres.
 
 ## Bagaimana Jika Pengiriman Terlambat?
 
@@ -124,4 +124,4 @@ Meski jarang terjadi, keterlambatan bisa saja terjadi akibat kondisi lalu lintas
 
 ---
 
-Punya pertanyaan spesifik tentang estimasi waktu untuk pengiriman Anda? [Hubungi kami via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20menanyakan%20estimasi%20waktu%20pengiriman%20dari%20Jakarta%20ke%20Bandung.) — kami akan berikan estimasi yang akurat berdasarkan kebutuhan spesifik Anda.
+Punya pertanyaan spesifik tentang estimasi waktu untuk pengiriman Anda? [Hubungi kami via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20menanyakan%20estimasi%20waktu%20pengiriman%20dari%20Jakarta%20ke%20Bandung.). Kami akan berikan estimasi yang akurat berdasarkan kebutuhan spesifik Anda.

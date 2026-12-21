@@ -8,9 +8,9 @@ tag: "Guide"
 
 ## First Time Using a Freight Service? Here's What You Need to Know
 
-Many growing business owners feel unsure the first time they need to arrange shipping for large quantities of goods. Sending a personal package through services like JNE or Gojek is familiar territory — but using a cargo freight service for B2B needs is a different game altogether.
+Many growing business owners feel unsure the first time they need to arrange shipping for large quantities of goods. Sending a personal package through services like JNE or Gojek is familiar territory, but using a cargo freight service for B2B needs is a different game altogether.
 
-This guide is written specifically for you if you're using a professional freight service on the Jakarta-Bandung route for the first time. No unnecessary technical jargon — just practical steps you can put to use right away.
+This guide is written specifically for you if you're using a professional freight service on the Jakarta-Bandung route for the first time. No unnecessary technical jargon, just practical steps you can put to use right away.
 
 **Read also:** [How to Choose the Right Jakarta-Bandung Freight Service](/en/blog/how-to-choose-a-jakarta-bandung-freight-service) · [Jakarta-Bandung Shipping Cost Guide 2026: Factors and Price Estimates](/en/blog/jakarta-bandung-shipping-costs)
 
@@ -41,7 +41,7 @@ Before contacting a freight service, have the following information ready:
 
 - **Actual weight** (weigh the goods once packed)
 - **Total dimensions** (L × W × H in cm), or dimensions per unit
-- **Volumetric weight** = (L × W × H) / 4,000 — use whichever figure is greater
+- **Volumetric weight** = (L × W × H) / 4,000, use whichever figure is greater
 
 ### Frequency
 
@@ -62,7 +62,7 @@ This information is what you'll need to get an accurate price quote.
 
 ## How to Contact a Freight Service
 
-Most B2B freight services are reached via WhatsApp or phone — not through a website or app the way a typical marketplace works.
+Most B2B freight services are reached via WhatsApp or phone, not through a website or app the way a typical marketplace works.
 
 When you first get in touch, share:
 
@@ -102,8 +102,8 @@ Once you've agreed on price, confirm:
 ### Step 2: Prepare Your Documents
 
 At minimum, you'll need:
-- **A delivery note (surat jalan)** — this can be a form your logistics partner provides, or one you create yourself. At minimum it should include: sender's name, sender's address, recipient's name, destination address, description of goods, and quantity.
-- **Package labels** — attached to every box/unit
+- **A delivery note (surat jalan)**: this can be a form your logistics partner provides, or one you create yourself. At minimum it should include: sender's name, sender's address, recipient's name, destination address, description of goods, and quantity.
+- **Package labels**: attached to every box/unit
 
 ### Step 3: Prepare Your Goods
 
@@ -144,10 +144,10 @@ A: A professional logistics partner can provide an official invoice. Ask about t
 
 **Communicate your expectations clearly.** If there's something specific you need (for example, cargo must arrive before a certain time), say so upfront. Don't assume your partner already knows.
 
-**Keep all your documents.** The signed delivery note, proof of payment, and correspondence throughout the process — all of this is useful if any issue comes up later.
+**Keep all your documents.** The signed delivery note, proof of payment, and correspondence throughout the process. All of this is useful if any issue comes up later.
 
 **Give feedback after the shipment.** If anything fell short, say so. A good logistics partner will value the feedback and act on it.
 
 ---
 
-Ready to start your first shipment? [Contact Transit via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20this%20is%20my%20first%20time%20using%20a%20Jakarta-Bandung%20freight%20service%20and%20I%27d%20like%20some%20advice.) — we're happy to walk you through the whole process, from start to finish.
+Ready to start your first shipment? [Contact Transit via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20this%20is%20my%20first%20time%20using%20a%20Jakarta-Bandung%20freight%20service%20and%20I%27d%20like%20some%20advice.). We're happy to walk you through the whole process, from start to finish.

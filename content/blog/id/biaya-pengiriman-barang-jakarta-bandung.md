@@ -29,8 +29,8 @@ Yang digunakan untuk perhitungan tarif adalah mana yang lebih besar antara berat
 
 Jenis barang mempengaruhi cara penanganan dan tarif pengiriman:
 
-- **Barang umum:** Tarif standar — elektronik, tekstil, peralatan kantor
-- **Barang industri:** Mungkin memerlukan penanganan khusus — bahan baku, komponen mesin
+- **Barang umum:** Tarif standar (elektronik, tekstil, peralatan kantor)
+- **Barang industri:** Mungkin memerlukan penanganan khusus (bahan baku, komponen mesin)
 - **Barang mudah pecah/fragile:** Perlu packaging tambahan dan penanganan ekstra
 - **Barang bernilai tinggi:** Mungkin memerlukan pengamanan tambahan
 

@@ -150,7 +150,7 @@
     "backLink": "← Back to Blog"
   },
   "Meta": {
-    "title": "Transit — Freight Forwarding & Trucking Jakarta Bandung",
+    "title": "Freight Forwarding & Trucking Jakarta Bandung | Transit",
     "titleTemplate": "%s | Transit",
     "description": "Transit - Trusted two-way freight forwarding and trucking service between Jakarta and Bandung since 2001. Fast, on-time, and secure shipping for your business needs.",
     "keywords": [
@@ -165,17 +165,15 @@
       "ftl ltl indonesia",
       "bandung jakarta trucking"
     ],
-    "ogTitle": "Transit — Freight Forwarding Jakarta Bandung Since 2001",
-    "ogDescription": "Trusted trucking service on the Jakarta-Bandung route. Fast, on-time, and secure shipping for your business needs.",
-    "ogImageAlt": "Transit, Jakarta Bandung freight service",
-    "twitterTitle": "Transit — Freight Forwarding Jakarta Bandung",
-    "twitterDescription": "Trusted freight forwarding and trucking service on the Jakarta-Bandung route since 2001.",
+    "ogTitle": "Transit | Jakarta Bandung B2B Freight Since 2001",
+    "ogDescription": "Two-way freight every day for factories and distributors. Picked up at your warehouse, 99% delivered on time. Request a quote on WhatsApp.",
+    "ogImageAlt": "Transit logo above a photo of three cargo trucks, with the text Jakarta Bandung freight",
     "home": {
-      "title": "Transit — Freight Forwarding & Trucking Jakarta Bandung Since 2001",
+      "title": "Freight Forwarding & Trucking Jakarta Bandung | Transit",
       "description": "Trusted two-way freight forwarding and trucking service across Jakarta, Tangerang, Serpong (BSD) ⇄ Bandung since 2001. Fast overland delivery, on time, secure, transparent pricing. B2B logistics solutions for factories & businesses. Free consultation via WhatsApp."
     },
     "blog": {
-      "title": "Blog — Freight & Logistics Tips Jakarta Bandung",
+      "title": "Freight & Logistics Tips Jakarta Bandung",
       "description": "Read articles and tips about freight forwarding, shipping, logistics, and cargo transport on the Jakarta-Bandung route from Transit."
     }
   },
@@ -184,8 +182,8 @@
       "description": "Trusted freight forwarding and trucking service on the Jakarta-Bandung route since 2001. Serving cargo shipping, industrial goods, and B2B logistics needs."
     },
     "bandungBranch": {
-      "name": "Transit — Bandung Branch",
-      "description": "Transit's Bandung branch — freight forwarding and trucking service on the Jakarta-Bandung route by land."
+      "name": "Transit Bandung Branch",
+      "description": "Transit's Bandung branch, a freight forwarding and trucking service on the Jakarta-Bandung route by land."
     }
   }
 }

@@ -12,7 +12,7 @@ When talking with a freight or cargo service, two terms come up often: **FTL (Fu
 
 ### Full Truck Load (FTL)
 
-FTL means you rent **one entire truck** to carry only your goods. The truck's full capacity — both weight and volume — is dedicated exclusively to your shipment.
+FTL means you rent **one entire truck** to carry only your goods. The truck's full capacity (both weight and volume) is dedicated exclusively to your shipment.
 
 **FTL characteristics:**
 - The truck travels directly from your pickup location to the destination
@@ -51,11 +51,11 @@ If your cargo volume already fills more than 50-60% of a truck's capacity, it's 
 
 ### When Your Goods Are Sensitive or High-Value
 
-For goods that need special handling — expensive electronics, precision equipment, or fragile items — FTL is the better recommendation. Your cargo stays in one place, isn't mixed with other loads, and carries a lower risk of damage.
+For goods that need special handling (expensive electronics, precision equipment, or fragile items), FTL is the better recommendation. Your cargo stays in one place, isn't mixed with other loads, and carries a lower risk of damage.
 
 ### When the Deadline Is Tight
 
-FTL travels directly from pickup to destination with no stops along the way. If you need shipping that's predictable and fast — for example, to meet a factory production deadline — FTL is the safer choice.
+FTL travels directly from pickup to destination with no stops along the way. If you need shipping that's predictable and fast (for example, to meet a factory production deadline), FTL is the safer choice.
 
 ### When Your Goods Need Special Conditions
 
@@ -122,4 +122,4 @@ Not sure which one fits your needs? Our team is ready to help assess your situat
 
 ---
 
-[Talk to us about your shipping needs via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20advice%20on%20FTL%20vs%20LTL%20service%20for%20Jakarta-Bandung%20shipping.) — free, no obligation.
+[Talk to us about your shipping needs via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20advice%20on%20FTL%20vs%20LTL%20service%20for%20Jakarta-Bandung%20shipping.), free, no obligation.

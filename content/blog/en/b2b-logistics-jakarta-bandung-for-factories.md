@@ -8,7 +8,7 @@ tag: "B2B Logistics"
 
 ## B2B Logistics: Different from Regular Shipping
 
-Most logistics guides are written for ordinary consumers — people who occasionally send a package or a parcel to a friend. But if you're managing a factory supply chain or distributing products to hundreds of locations, your needs look very different.
+Most logistics guides are written for ordinary consumers, people who occasionally send a package or a parcel to a friend. But if you're managing a factory supply chain or distributing products to hundreds of locations, your needs look very different.
 
 **B2B logistics on the Jakarta-Bandung route** has its own dynamics:
 
@@ -17,7 +17,7 @@ Most logistics guides are written for ordinary consumers — people who occasion
 - More complex documentation (purchase orders, delivery notes, invoices)
 - Greater consequences when delays happen
 
-This article is written specifically for businesses like yours: factories, manufacturers, distributors, and B2B companies that need a logistics partner — not just a run-of-the-mill delivery service.
+This article is written specifically for businesses like yours: factories, manufacturers, distributors, and B2B companies that need a logistics partner, not just a run-of-the-mill delivery service.
 
 **Read also:** [Regular, Express, and Contract Freight Service: Which Is Right for Your Business?](/en/blog/regular-vs-express-vs-contract-freight) · [The Complete Bulk Cargo Shipping Checklist for Jakarta-Bandung](/en/blog/bulk-cargo-shipping-checklist-jakarta-bandung)
 
@@ -25,7 +25,7 @@ This article is written specifically for businesses like yours: factories, manuf
 
 ### Shipping Needs That Can't Wait
 
-For a factory, delayed raw materials mean a stalled production line. For a distributor, a late delivery to a retailer means lost sales. This isn't a mere inconvenience — it hits the bottom line directly.
+For a factory, delayed raw materials mean a stalled production line. For a distributor, a late delivery to a retailer means lost sales. This isn't a mere inconvenience. It hits the bottom line directly.
 
 ### The Complexity of Multi-Point Coordination
 
@@ -54,7 +54,7 @@ A professional B2B logistics partner should be able to provide a written SLA tha
 - Liability for damaged or lost goods
 - A clear claims process
 
-Don't work with a freight service that can't put its commitments in writing — that's a sign they're not serious about serving B2B clients.
+Don't work with a freight service that can't put its commitments in writing. That's a sign they're not serious about serving B2B clients.
 
 ### Adequate Fleet and Capacity
 
@@ -98,9 +98,9 @@ Rather than shipping ad hoc every time, set up a regular delivery schedule. This
 
 A long-term contract with your logistics partner gives you:
 
-- **Locked-in pricing** — no sudden increases
-- **Fleet priority** — vehicles available on schedule
-- **A stronger working relationship** — a partner who already knows your needs
+- **Locked-in pricing**: no sudden increases
+- **Fleet priority**: vehicles available on schedule
+- **A stronger working relationship**: a partner who already knows your needs
 
 ### Regular Performance Reviews
 
@@ -122,9 +122,9 @@ An experienced partner:
 - Has already faced a wide range of scenarios and knows how to handle them
 - Has a network of connections along the route that helps when problems arise
 - Understands that a single delay can have a domino effect on a client's operations
-- Has a reputation to protect — which makes them more accountable
+- Has a reputation to protect, which makes them more accountable
 
-Transit, operating since 2001, has been through multiple economic cycles, changes in road infrastructure, and countless logistics challenges. This experience isn't just a number on a website — it's real capacity to manage the complexity of B2B logistics.
+Transit, operating since 2001, has been through multiple economic cycles, changes in road infrastructure, and countless logistics challenges. This experience isn't just a number on a website. It's real capacity to manage the complexity of B2B logistics.
 
 ## Start with a Free Consultation
 

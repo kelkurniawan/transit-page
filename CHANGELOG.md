@@ -9,6 +9,9 @@ All notable changes to the Transit website project.
 Perubahan yang sudah diimplementasikan tapi belum di-deploy ke production.
 
 ### Added
+- **Preview link media sosial baru**: `og-id.jpg` dan `og-en.jpg` menggantikan `og-image.jpg`.
+  Logo dan teks berada di tengah supaya tetap utuh saat WhatsApp memotong gambar jadi kotak.
+  Judul dan deskripsi share ditulis ulang, dan kartu X mengikuti `openGraph` tiap halaman.
 - **Redesign beranda berbasis foto (ID + EN)**: header putih, hero foto truk, tiga layanan
   dengan foto, langkah pemesanan, dua pool, FAQ, dan CTA penutup di footer. Section WhyUs,
   PainGain, Route, CTA, dan Contact dihapus beserta teks dan CSS-nya. Anchor `/#rute` dan

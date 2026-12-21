@@ -1,7 +1,7 @@
 ---
 translationKey: "ekspedisi-bandung-ke-jakarta"
 title: "Bandung to Jakarta Freight: Routes, Transit Times, and How Rates Are Calculated"
-description: "A complete guide to freight heading from Bandung to Jakarta — pickup areas across Greater Bandung, the Cipularang and Cisumdawu routes, transit times, and onward delivery to Tangerang, BSD, and Bekasi."
+description: "A complete guide to freight heading from Bandung to Jakarta: pickup areas across Greater Bandung, the Cipularang and Cisumdawu routes, transit times, and onward delivery to Tangerang, BSD, and Bekasi."
 date: "2026-09-02"
 tag: "Service Areas"
 ---
@@ -28,10 +28,10 @@ Every district, including the small-industry clusters around Cigondewah, Kopo, A
 
 ### Bandung Regency
 
-- **Dayeuhkolot and Banjaran** — textile and garment centers
-- **Majalaya** — the textile manufacturing belt
-- **Soreang and Katapang** — industrial and warehousing areas
-- **Rancaekek and Cicalengka** — the eastern industrial corridor
+- **Dayeuhkolot and Banjaran**: textile and garment centers
+- **Majalaya**: the textile manufacturing belt
+- **Soreang and Katapang**: industrial and warehousing areas
+- **Rancaekek and Cicalengka**: the eastern industrial corridor
 
 ### West Bandung
 
@@ -100,4 +100,4 @@ Businesses shipping out of Bandung every week, or on set days each week, are usu
 
 ---
 
-Need freight service from Bandung to Jakarta for your business? [Contact us on WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20freight%20service%20from%20Bandung%20to%20Jakarta.) — tell us the pickup point, destination, and estimated volume, and our team will prepare a quote.
+Need freight service from Bandung to Jakarta for your business? [Contact us on WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20freight%20service%20from%20Bandung%20to%20Jakarta.). Tell us the pickup point, destination, and estimated volume, and our team will prepare a quote.
