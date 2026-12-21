@@ -150,7 +150,7 @@
     "backLink": "← Kembali ke Blog"
   },
   "Meta": {
-    "title": "Transit — Jasa Ekspedisi & Angkutan Barang Jakarta Bandung",
+    "title": "Jasa Ekspedisi & Angkutan Barang Jakarta Bandung | Transit",
     "titleTemplate": "%s | Transit",
     "description": "Transit - Jasa ekspedisi dan angkutan barang terpercaya rute dua arah Jakarta-Bandung dan Bandung-Jakarta sejak 2001. Pengiriman cepat, tepat waktu, dan aman untuk kebutuhan bisnis Anda.",
     "keywords": [
@@ -185,17 +185,15 @@
       "cargo bandung serpong bsd",
       "ekspedisi dua arah jakarta bandung"
     ],
-    "ogTitle": "Transit — Jasa Ekspedisi Jakarta Bandung Sejak 2001",
-    "ogDescription": "Layanan angkutan barang terpercaya rute Jakarta-Bandung. Pengiriman cepat, tepat waktu, dan aman untuk kebutuhan bisnis Anda.",
-    "ogImageAlt": "Transit, jasa ekspedisi Jakarta Bandung",
-    "twitterTitle": "Transit — Jasa Ekspedisi Jakarta Bandung",
-    "twitterDescription": "Jasa ekspedisi dan angkutan barang terpercaya rute Jakarta-Bandung sejak 2001.",
+    "ogTitle": "Transit | Mitra Ekspedisi B2B Jakarta Bandung Sejak 2001",
+    "ogDescription": "Angkutan barang dua arah setiap hari untuk pabrik dan distributor. Dijemput di gudang Anda, 99% tiba tepat waktu. Minta penawaran lewat WhatsApp.",
+    "ogImageAlt": "Logo Transit di atas foto tiga truk barang, dengan teks Ekspedisi Jakarta Bandung",
     "home": {
-      "title": "Transit — Jasa Ekspedisi & Angkutan Barang Jakarta Bandung Sejak 2001",
+      "title": "Jasa Ekspedisi & Angkutan Barang Jakarta Bandung | Transit",
       "description": "Jasa ekspedisi & angkutan barang terpercaya rute dua arah Jakarta, Tangerang, Serpong (BSD) ⇄ Bandung sejak 2001. Pengiriman cepat via darat, tepat waktu, aman, harga transparan. Solusi logistik B2B untuk pabrik & bisnis. Konsultasi gratis via WhatsApp."
     },
     "blog": {
-      "title": "Blog — Tips Ekspedisi & Logistik Jakarta Bandung",
+      "title": "Tips Ekspedisi & Logistik Jakarta Bandung",
       "description": "Baca artikel dan tips seputar jasa ekspedisi, pengiriman barang, logistik, dan angkutan cargo rute Jakarta-Bandung dari Transit."
     }
   },
@@ -204,8 +202,8 @@
       "description": "Jasa ekspedisi dan angkutan barang terpercaya rute Jakarta-Bandung sejak 2001. Melayani pengiriman cargo, barang industri, dan kebutuhan logistik B2B."
     },
     "bandungBranch": {
-      "name": "Transit — Cabang Bandung",
-      "description": "Cabang Bandung Transit — jasa ekspedisi dan angkutan barang rute Jakarta-Bandung via jalur darat."
+      "name": "Transit Cabang Bandung",
+      "description": "Cabang Bandung Transit, jasa ekspedisi dan angkutan barang rute Jakarta-Bandung via jalur darat."
     }
   }
 }

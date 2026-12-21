@@ -8,7 +8,7 @@ tag: "Logistics Tips"
 
 ## Bulk Shipments: More Things That Can Go Wrong
 
-Shipping cargo in bulk — whether that's dozens of boxes, several pallets, or a full truckload — carries a different level of complexity than smaller shipments. The bigger the volume, the more there is to prepare.
+Shipping cargo in bulk (whether that's dozens of boxes, several pallets, or a full truckload) carries a different level of complexity than smaller shipments. The bigger the volume, the more there is to prepare.
 
 This checklist is built on years of experience handling B2B shipments on the Jakarta-Bandung route. Use it as your guide before every large shipment.
 
@@ -28,7 +28,7 @@ This checklist is built on years of experience handling B2B shipments on the Jak
 
 ### Condition of Goods
 
-- [ ] Inspect the condition of your goods — anything damaged before shipping?
+- [ ] Inspect the condition of your goods: anything damaged before shipping?
 - [ ] Photograph the condition of your goods before packing
 - [ ] Separate goods that need special handling (fragile, liquid, flammable)
 - [ ] Make sure goods that shouldn't come into contact with each other are packaged separately
@@ -47,10 +47,10 @@ This checklist is built on years of experience handling B2B shipments on the Jak
 
 ## Part 2: Shipping Documents
 
-- [ ] **Delivery Note (Surat Jalan)** — prepared with full details: sender, recipient, contents, quantity
-- [ ] **Packing List** — a complete list of every item in the shipment
-- [ ] **Invoice** (if required) — for accounting and recipient verification purposes
-- [ ] **Purchase Order** — the recipient's PO number, if applicable
+- [ ] **Delivery Note (Surat Jalan)**: prepared with the sender, recipient, contents, and quantity
+- [ ] **Packing List**: a complete list of every item in the shipment
+- [ ] **Invoice** (if required): for accounting and recipient verification purposes
+- [ ] **Purchase Order**: the recipient's PO number, if applicable
 - [ ] All documents printed in sufficient copies (usually 2-3 sets)
 - [ ] One set of documents prepared for the driver, one set kept in the sender's records
 
@@ -98,7 +98,7 @@ This checklist is built on years of experience handling B2B shipments on the Jak
 ## Part 6: When the Driver Arrives for Pickup
 
 - [ ] Match shipping documents against the physical goods
-- [ ] Count boxes/pallets together with the driver — both parties agree on the count
+- [ ] Count boxes/pallets together with the driver until both parties agree on the count
 - [ ] Driver signs the goods receipt
 - [ ] Photograph the condition of goods during loading (documentation)
 - [ ] Confirm goods are loaded correctly and secured inside the truck
@@ -130,11 +130,11 @@ This checklist is built on years of experience handling B2B shipments on the Jak
 
 If you ship in bulk on a regular basis, consider:
 
-**Create standard document templates** — delivery notes, packing lists, and labels you can reuse instead of building from scratch every time.
+**Create standard document templates**: delivery notes, packing lists, and labels you can reuse instead of building from scratch every time.
 
-**Save this checklist as a template** and make it your warehouse team's SOP — consistency is the key to shipments that consistently run smoothly.
+**Save this checklist as a template** and make it your warehouse team's SOP. Consistency is the key to shipments that consistently run smoothly.
 
-**Evaluate every shipment** — once a shipment is complete, note what went well and what could be improved. Small, consistent improvements add up to a far more efficient system over time.
+**Evaluate every shipment**: once a shipment is complete, note what went well and what could be improved. Small, consistent improvements add up to a far more efficient system over time.
 
 ---
 

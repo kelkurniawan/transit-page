@@ -1,7 +1,7 @@
 ---
 translationKey: "ekspedisi-bandung-ke-jakarta"
 title: "Ekspedisi Bandung ke Jakarta: Rute, Waktu Tempuh, dan Cara Menghitung Tarif"
-description: "Panduan lengkap jasa ekspedisi arah Bandung ke Jakarta — area pickup di Bandung Raya, rute Cipularang dan Cisumdawu, estimasi waktu, serta pengantaran lanjutan ke Tangerang, BSD, dan Bekasi."
+description: "Panduan lengkap jasa ekspedisi arah Bandung ke Jakarta: area pickup di Bandung Raya, rute Cipularang dan Cisumdawu, estimasi waktu, serta pengantaran lanjutan ke Tangerang, BSD, dan Bekasi."
 date: "2026-09-02"
 tag: "Area Layanan"
 ---
@@ -28,10 +28,10 @@ Seluruh kecamatan, termasuk kawasan padat industri kecil seperti Cigondewah, Kop
 
 ### Kabupaten Bandung
 
-- **Dayeuhkolot dan Banjaran** — sentra tekstil dan garmen
-- **Majalaya** — kawasan pertekstilan
-- **Soreang dan Katapang** — area industri dan pergudangan
-- **Rancaekek dan Cicalengka** — koridor industri sisi timur
+- **Dayeuhkolot dan Banjaran**: sentra tekstil dan garmen
+- **Majalaya**: kawasan pertekstilan
+- **Soreang dan Katapang**: area industri dan pergudangan
+- **Rancaekek dan Cicalengka**: koridor industri sisi timur
 
 ### Bandung Barat
 
@@ -100,4 +100,4 @@ Bisnis yang mengirim dari Bandung setiap minggu, atau pada hari tertentu tiap mi
 
 ---
 
-Perlu ekspedisi dari Bandung ke Jakarta untuk kebutuhan bisnis Anda? [Hubungi kami via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20menanyakan%20layanan%20ekspedisi%20dari%20Bandung%20ke%20Jakarta.) — sebutkan titik pickup, tujuan, dan perkiraan volume, dan tim kami akan menyiapkan penawarannya.
+Perlu ekspedisi dari Bandung ke Jakarta untuk kebutuhan bisnis Anda? [Hubungi kami via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20menanyakan%20layanan%20ekspedisi%20dari%20Bandung%20ke%20Jakarta.). Sebutkan titik pickup, tujuan, dan perkiraan volume, dan tim kami akan menyiapkan penawarannya.

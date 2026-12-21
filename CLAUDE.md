@@ -102,7 +102,7 @@ transit/
 │       ├── id/                 # Indonesian articles (.md) — 14 files
 │       └── en/                 # English articles (.md) — 14 files, paired via translationKey
 ├── public/
-│   ├── images/                 # Self-hosted stock photos (free license) + og-image.jpg
+│   ├── images/                 # Self-hosted stock photos (free license) + og-id.jpg / og-en.jpg (share preview)
 │   ├── robots.txt
 │   └── favicon.svg
 ├── CLAUDE.md                   # This file

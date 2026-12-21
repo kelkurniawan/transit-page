@@ -46,11 +46,11 @@ Experienced logistics partners factor this into their departure planning.
 
 ### 3. Number and Location of Delivery Points
 
-If your shipment covers multiple points — say, three different warehouses — total delivery time will be longer due to loading and unloading at each stop.
+If your shipment covers multiple points (say, three different warehouses), total delivery time will be longer due to loading and unloading at each stop.
 
 ### 4. Cargo Condition and Loading Process
 
-Goods that are easy to load — standard boxes, neatly stacked pallets — move through the process faster. Irregularly shaped, oversized cargo, or goods requiring special strapping take longer to load.
+Goods that are easy to load (standard boxes, neatly stacked pallets) move through the process faster. Irregularly shaped, oversized cargo, or goods requiring special strapping take longer to load.
 
 ### 5. Weather
 
@@ -60,7 +60,7 @@ Heavy rain, particularly around the Purwakarta and Cipularang areas which are pr
 
 ### Regular Service (Most Popular)
 
-Regular service works well for shipments without extreme urgency — planned raw material deliveries, routine warehouse restocking, or standard product distribution.
+Regular service works well for shipments without extreme urgency: planned raw material deliveries, routine warehouse restocking, or standard product distribution.
 
 **Timeline:**
 - **Day 1:** Order confirmation and pickup scheduling
@@ -71,7 +71,7 @@ Regular service works well for shipments without extreme urgency — planned raw
 
 ### Same-Day Express Service
 
-For urgent needs — a component your factory needs right away, or cargo that absolutely must be in Bandung today.
+For urgent needs, such as a component your factory needs right away, or cargo that absolutely must be in Bandung today.
 
 **Timeline:**
 - **Morning:** Pickup happens in the morning (before 10:00)
@@ -80,7 +80,7 @@ For urgent needs — a component your factory needs right away, or cargo that ab
 
 ### Next Day Service
 
-A middle ground between regular and express — more reliable than regular, more economical than same-day.
+A middle ground between regular and express, more reliable than regular, more economical than same-day.
 
 **Timeline:**
 - **Day 1 (evening):** Pickup and loading
@@ -104,7 +104,7 @@ When the driver arrives for pickup, your cargo should already be:
 - Accompanied by documents (delivery notes, packing lists)
 - Ready for loading, with your warehouse team on standby
 
-Slow loading on the shipper's side is a common — and often overlooked — cause of delay.
+Slow loading on the shipper's side is a common (and often overlooked) cause of delay.
 
 ### Communicate Deadlines Clearly
 
@@ -112,7 +112,7 @@ If you have a specific deadline ("cargo MUST be in Bandung before Tuesday at 08:
 
 ### Choose the Right Service
 
-Don't book regular service if you need your cargo tomorrow. Regular service is estimated at 1-2 business days — meaning it could arrive on day 2, not guaranteed on day 1. If there's urgency, choose express instead.
+Don't book regular service if you need your cargo tomorrow. Regular service is estimated at 1-2 business days, meaning it could arrive on day 2, not guaranteed on day 1. If there's urgency, choose express instead.
 
 ## What If a Shipment Is Delayed?
 
@@ -124,4 +124,4 @@ While rare, delays can happen due to severe traffic, bad weather, or unexpected 
 
 ---
 
-Have a specific question about transit time for your shipment? [Contact us via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20transit%20times%20from%20Jakarta%20to%20Bandung.) — we'll give you an accurate estimate based on your specific needs.
+Have a specific question about transit time for your shipment? [Contact us via WhatsApp](https://wa.me/6282124064792?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20transit%20times%20from%20Jakarta%20to%20Bandung.). We'll give you an accurate estimate based on your specific needs.

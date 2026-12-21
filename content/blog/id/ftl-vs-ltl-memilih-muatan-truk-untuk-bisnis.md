@@ -12,7 +12,7 @@ Ketika berbicara dengan jasa ekspedisi atau angkutan barang, dua istilah ini ser
 
 ### Full Truck Load (FTL)
 
-FTL berarti Anda menyewa **satu truk penuh** untuk mengangkut barang Anda saja. Seluruh kapasitas truk — baik dari sisi berat maupun volume — digunakan hanya untuk pengiriman Anda.
+FTL berarti Anda menyewa **satu truk penuh** untuk mengangkut barang Anda saja. Seluruh kapasitas truk (baik dari sisi berat maupun volume) digunakan hanya untuk pengiriman Anda.
 
 **Karakteristik FTL:**
 - Truk berangkat langsung dari lokasi pickup Anda ke tujuan
@@ -51,11 +51,11 @@ Jika volume barang sudah mencapai lebih dari 50-60% kapasitas truk, biasanya leb
 
 ### Ketika Barang Anda Sensitif atau Bernilai Tinggi
 
-Untuk barang yang memerlukan penanganan khusus — elektronik mahal, peralatan presisi, atau barang fragile — FTL lebih direkomendasikan. Barang tidak berpindah-pindah, tidak dicampur dengan muatan lain, dan risiko kerusakan lebih rendah.
+Untuk barang yang memerlukan penanganan khusus (elektronik mahal, peralatan presisi, atau barang fragile), FTL lebih direkomendasikan. Barang tidak berpindah-pindah, tidak dicampur dengan muatan lain, dan risiko kerusakan lebih rendah.
 
 ### Ketika Deadline Ketat
 
-FTL berangkat langsung dari pickup ke tujuan tanpa singgah. Jika Anda butuh pengiriman yang predictable dan cepat — misalnya untuk memenuhi deadline produksi pabrik — FTL adalah pilihan yang lebih aman.
+FTL berangkat langsung dari pickup ke tujuan tanpa singgah. Jika Anda butuh pengiriman yang predictable dan cepat (misalnya untuk memenuhi deadline produksi pabrik), FTL adalah pilihan yang lebih aman.
 
 ### Ketika Barang Membutuhkan Kondisi Khusus
 
@@ -122,4 +122,4 @@ Tidak yakin mana yang lebih cocok untuk kebutuhan Anda? Tim kami siap membantu m
 
 ---
 
-[Konsultasikan kebutuhan pengiriman Anda via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20konsultasi%20mengenai%20layanan%20FTL%20atau%20LTL%20untuk%20pengiriman%20Jakarta-Bandung.) — gratis, tanpa kewajiban.
+[Konsultasikan kebutuhan pengiriman Anda via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20konsultasi%20mengenai%20layanan%20FTL%20atau%20LTL%20untuk%20pengiriman%20Jakarta-Bandung.), gratis, tanpa kewajiban.

@@ -38,7 +38,7 @@ export async function generateMetadata({
       type: "website",
       images: [
         {
-          url: "/images/og-image.jpg",
+          url: `/images/og-${locale}.jpg`,
           width: 1200,
           height: 630,
           alt: t("ogImageAlt"),

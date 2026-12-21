@@ -58,13 +58,13 @@ export async function generateMetadata({
       locale: locale === "id" ? "id_ID" : "en_US",
       type: "article",
       publishedTime: post.date,
-      images: [{ url: "/images/og-image.jpg", width: 1200, height: 630 }],
+      images: [{ url: `/images/og-${locale}.jpg`, width: 1200, height: 630 }],
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.description,
-      images: ["/images/og-image.jpg"],
+      images: [`/images/og-${locale}.jpg`],
     },
   };
 }
@@ -121,7 +121,7 @@ export default async function BlogPostPage({
     datePublished: post.date,
     dateModified: post.date,
     inLanguage: locale === "id" ? "id-ID" : "en-US",
-    image: `${SITE_URL}/images/og-image.jpg`,
+    image: `${SITE_URL}/images/og-${locale}.jpg`,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     author: { "@type": "Organization", name: "Transit" },
     publisher: {

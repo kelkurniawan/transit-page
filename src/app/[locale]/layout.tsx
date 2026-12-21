@@ -46,7 +46,7 @@ export async function generateMetadata({
       type: "website",
       images: [
         {
-          url: "/images/og-image.jpg",
+          url: `/images/og-${locale}.jpg`,
           width: 1200,
           height: 630,
           alt: t("ogImageAlt"),
@@ -54,10 +54,8 @@ export async function generateMetadata({
       ],
     },
     twitter: {
+      // title, description, dan images diisi Next.js dari openGraph tiap halaman.
       card: "summary_large_image",
-      title: t("twitterTitle"),
-      description: t("twitterDescription"),
-      images: ["/images/og-image.jpg"],
     },
     robots: {
       index: true,
@@ -114,7 +112,7 @@ export default async function RootLayout({
     },
     email: "transitmegaraja@gmail.com",
     url: "https://transitexpress.my.id",
-    image: "https://transitexpress.my.id/images/og-image.jpg",
+    image: `https://transitexpress.my.id/images/og-${locale}.jpg`,
     geo: {
       "@type": "GeoCoordinates",
       latitude: -6.1656,

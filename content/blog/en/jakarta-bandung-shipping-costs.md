@@ -29,8 +29,8 @@ Whichever is greater between actual weight and volumetric weight is what's used 
 
 The nature of your cargo affects both handling and pricing:
 
-- **General goods:** Standard rate — electronics, textiles, office equipment
-- **Industrial goods:** May require special handling — raw materials, machine components
+- **General goods:** Standard rate (electronics, textiles, office equipment)
+- **Industrial goods:** May require special handling (raw materials, machine components)
 - **Fragile goods:** Need extra packaging and careful handling
 - **High-value goods:** May require additional security measures
 
@@ -44,7 +44,7 @@ Delivery speed is directly tied to cost:
 
 ### 4. Pickup and Delivery Location
 
-The further a pickup or delivery point is from the main route, the more likely you'll see an additional charge. Easily accessible areas typically get standard rates, while harder-to-reach areas may carry a surcharge — this applies on both the Jakarta side and the Bandung side.
+The further a pickup or delivery point is from the main route, the more likely you'll see an additional charge. Easily accessible areas typically get standard rates, while harder-to-reach areas may carry a surcharge. This applies on both the Jakarta side and the Bandung side.
 
 ### 5. Shipping Frequency
 

@@ -8,7 +8,7 @@ tag: "Tips Logistik"
 
 ## Pengiriman Bulk: Lebih Banyak yang Bisa Salah
 
-Pengiriman cargo dalam jumlah besar — baik itu puluhan kardus, beberapa palet, atau satu truk penuh — punya tingkat kompleksitas yang berbeda dari pengiriman kecil-kecilan. Semakin besar volume, semakin banyak hal yang perlu dipersiapkan.
+Pengiriman cargo dalam jumlah besar (baik itu puluhan kardus, beberapa palet, atau satu truk penuh) punya tingkat kompleksitas yang berbeda dari pengiriman kecil-kecilan. Semakin besar volume, semakin banyak hal yang perlu dipersiapkan.
 
 Checklist ini dibuat berdasarkan pengalaman bertahun-tahun dalam menangani pengiriman B2B di rute Jakarta-Bandung. Gunakan sebagai panduan sebelum setiap pengiriman besar.
 
@@ -28,7 +28,7 @@ Checklist ini dibuat berdasarkan pengalaman bertahun-tahun dalam menangani pengi
 
 ### Kondisi Barang
 
-- [ ] Periksa kondisi barang — ada yang rusak sebelum dikirim?
+- [ ] Periksa kondisi barang: ada yang rusak sebelum dikirim?
 - [ ] Dokumentasikan kondisi barang dengan foto sebelum dipacking
 - [ ] Pisahkan barang yang memerlukan penanganan khusus (fragile, cair, mudah terbakar)
 - [ ] Pastikan barang yang tidak boleh bersentuhan sudah dipisahkan kemasannya
@@ -47,10 +47,10 @@ Checklist ini dibuat berdasarkan pengalaman bertahun-tahun dalam menangani pengi
 
 ## Bagian 2: Dokumen Pengiriman
 
-- [ ] **Surat Jalan** — sudah disiapkan dengan detail: pengirim, penerima, isi barang, jumlah
-- [ ] **Packing List** — daftar lengkap semua item dalam pengiriman
-- [ ] **Invoice** (jika diperlukan) — untuk keperluan akuntansi dan verifikasi penerima
-- [ ] **Purchase Order** — nomor PO dari penerima jika ada
+- [ ] **Surat Jalan**: sudah disiapkan dengan detail pengirim, penerima, isi barang, dan jumlah
+- [ ] **Packing List**: daftar lengkap semua item dalam pengiriman
+- [ ] **Invoice** (jika diperlukan): untuk keperluan akuntansi dan verifikasi penerima
+- [ ] **Purchase Order**: nomor PO dari penerima jika ada
 - [ ] Semua dokumen sudah dicetak dalam jumlah yang cukup (biasanya 2–3 rangkap)
 - [ ] Satu set dokumen disiapkan untuk dibawa pengemudi, satu set untuk arsip pengirim
 
@@ -98,7 +98,7 @@ Checklist ini dibuat berdasarkan pengalaman bertahun-tahun dalam menangani pengi
 ## Bagian 6: Saat Pengemudi Tiba untuk Pickup
 
 - [ ] Cocokkan dokumen pengiriman dengan physical barang
-- [ ] Hitung jumlah kardus/palet bersama pengemudi — keduanya setuju
+- [ ] Hitung jumlah kardus/palet bersama pengemudi sampai keduanya setuju
 - [ ] Pengemudi menandatangani tanda terima barang
 - [ ] Foto kondisi barang saat loading (dokumentasi)
 - [ ] Pastikan barang loaded dengan benar dan aman di dalam truk
@@ -130,11 +130,11 @@ Checklist ini dibuat berdasarkan pengalaman bertahun-tahun dalam menangani pengi
 
 Jika Anda melakukan pengiriman bulk secara rutin, pertimbangkan:
 
-**Buat template dokumen standar** — surat jalan, packing list, dan label yang bisa diisi ulang tanpa membuat dari nol setiap kali.
+**Buat template dokumen standar**: surat jalan, packing list, dan label yang bisa diisi ulang tanpa membuat dari nol setiap kali.
 
-**Simpan template checklist ini** dan jadikan SOP tim gudang Anda — konsistensi adalah kunci pengiriman yang selalu berjalan mulus.
+**Simpan template checklist ini** dan jadikan SOP tim gudang Anda. Konsistensi adalah kunci pengiriman yang selalu berjalan mulus.
 
-**Evaluasi setiap pengiriman** — setelah pengiriman selesai, catat apa yang berjalan baik dan apa yang bisa diperbaiki. Perbaikan kecil yang konsisten menghasilkan sistem yang jauh lebih efisien dalam jangka panjang.
+**Evaluasi setiap pengiriman**: setelah pengiriman selesai, catat apa yang berjalan baik dan apa yang bisa diperbaiki. Perbaikan kecil yang konsisten menghasilkan sistem yang jauh lebih efisien dalam jangka panjang.
 
 ---
 

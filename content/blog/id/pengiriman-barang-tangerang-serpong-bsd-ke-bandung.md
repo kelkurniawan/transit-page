@@ -8,9 +8,9 @@ tag: "Area Layanan"
 
 ## Kawasan Bisnis Tangerang-Serpong: Potensi Logistik yang Besar
 
-Tangerang, Serpong, dan BSD (Bumi Serpong Damai) bukan hanya kawasan permukiman — area ini adalah salah satu sentra industri dan bisnis terbesar di Indonesia. Ribuan perusahaan manufaktur, distributor, dan bisnis ritel beroperasi di sini, dan banyak dari mereka memiliki mitra bisnis atau pelanggan di Bandung.
+Tangerang, Serpong, dan BSD (Bumi Serpong Damai) bukan hanya kawasan permukiman. Area ini adalah salah satu sentra industri dan bisnis terbesar di Indonesia. Ribuan perusahaan manufaktur, distributor, dan bisnis ritel beroperasi di sini, dan banyak dari mereka memiliki mitra bisnis atau pelanggan di Bandung.
 
-Namun, tidak semua jasa ekspedisi melayani **pickup langsung dari Tangerang, Serpong, atau BSD**. Banyak yang hanya memiliki titik pengiriman di Jakarta, memaksa bisnis untuk membawa barang sendiri ke depo terlebih dahulu — membuang waktu dan biaya.
+Namun, tidak semua jasa ekspedisi melayani **pickup langsung dari Tangerang, Serpong, atau BSD**. Banyak yang hanya memiliki titik pengiriman di Jakarta, memaksa bisnis untuk membawa barang sendiri ke depo terlebih dahulu, membuang waktu dan biaya.
 
 Transit hadir sebagai solusi: **jasa angkutan barang door-to-door dari Tangerang, Serpong, dan BSD langsung ke Bandung, dua arah**.
 
@@ -57,7 +57,7 @@ Jarak dari Tangerang/Serpong ke Bandung sedikit lebih jauh dibanding dari pusat 
 
 ## Mengapa Bisnis di Tangerang-Serpong-BSD Memilih Transit
 
-### Pickup Langsung — Tidak Perlu ke Depo
+### Pickup Langsung, Tidak Perlu ke Depo
 
 Ini adalah keunggulan utama. Tim kami datang ke gudang atau kantor Anda di Tangerang/Serpong/BSD untuk menjemput barang. Tidak ada biaya tambahan untuk akses ke jalan tol dari arah Barat-Selatan Jakarta.
 
@@ -67,11 +67,11 @@ Pengemudi kami berpengalaman melewati rute Serpong → BSD → Tol TB Simatupang
 
 ### Armada yang Terawat
 
-Untuk jarak Tangerang-Bandung yang lebih panjang, kondisi kendaraan sangat penting. Kami memastikan setiap armada dalam kondisi prima sebelum berangkat — bukan karena aturan, tapi karena reputasi kami dibangun dari kepercayaan klien sejak 2001.
+Untuk jarak Tangerang-Bandung yang lebih panjang, kondisi kendaraan sangat penting. Kami memastikan setiap armada dalam kondisi prima sebelum berangkat, bukan karena aturan, tapi karena reputasi kami dibangun dari kepercayaan klien sejak 2001.
 
 ### Fleksibilitas Jadwal
 
-Bisnis di kawasan BSD dan Serpong sering memiliki jam operasional yang ketat. Kami bisa menyesuaikan jadwal pickup pagi hari sebelum jam kerja, atau sore hari setelah produksi selesai — sesuai kebutuhan Anda.
+Bisnis di kawasan BSD dan Serpong sering memiliki jam operasional yang ketat. Kami bisa menyesuaikan jadwal pickup pagi hari sebelum jam kerja, atau sore hari setelah produksi selesai, sesuai kebutuhan Anda.
 
 ## Kasus Penggunaan: Siapa yang Paling Diuntungkan?
 
@@ -92,11 +92,11 @@ Platform B2B yang mengirim dalam jumlah besar ke merchant di Bandung. Volume bes
 Prosesnya sederhana:
 
 1. **Hubungi kami** via WhatsApp dan ceritakan kebutuhan Anda (asal pickup, tujuan delivery, estimasi berat/volume)
-2. **Dapatkan penawaran harga** yang transparan — tidak ada biaya tersembunyi
+2. **Dapatkan penawaran harga** yang transparan, tidak ada biaya tersembunyi
 3. **Konfirmasi jadwal pickup** sesuai kebutuhan Anda
 4. **Barang dijemput** di lokasi Anda oleh pengemudi kami
 5. **Konfirmasi pengiriman** setelah barang tiba di tujuan
 
 ---
 
-Siap memindahkan barang dari Tangerang, Serpong, atau BSD ke Bandung? [Chat dengan kami via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20menanyakan%20layanan%20pengiriman%20barang%20dari%20Tangerang%2FSerpong%20ke%20Bandung.) — tim kami siap membantu dan memberikan penawaran harga terbaik.
+Siap memindahkan barang dari Tangerang, Serpong, atau BSD ke Bandung? [Chat dengan kami via WhatsApp](https://wa.me/6282124064792?text=Halo%2C%20saya%20ingin%20menanyakan%20layanan%20pengiriman%20barang%20dari%20Tangerang%2FSerpong%20ke%20Bandung.). Tim kami siap membantu dan memberikan penawaran harga terbaik.
