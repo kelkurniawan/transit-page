@@ -5,6 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Analytics } from "@vercel/analytics/next";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import AnalyticsEvents from "@/components/AnalyticsEvents";
+import LogoIcon from "@/components/icons/LogoIcon";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
 
@@ -183,7 +184,7 @@ export default async function RootLayout({
   return (
     <html lang={locale}>
       <head>
-        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="/favicon.ico" sizes="32x32" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <script
@@ -205,6 +206,9 @@ export default async function RootLayout({
         </noscript>
       </head>
       <body suppressHydrationWarning>
+        <div className="page-loader" aria-hidden="true">
+          <LogoIcon className="page-loader-icon" />
+        </div>
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
         <AnalyticsEvents />
         <Analytics />

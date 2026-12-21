@@ -88,7 +88,7 @@ transit/
 │   │   ├── LanguageSwitcher.tsx # ID/EN toggle (optional slugMap on article pages)
 │   │   ├── FadeInObserver.tsx  # IntersectionObserver fade-in (client)
 │   │   └── icons/
-│   │       ├── LogoIcon.tsx    # SVG truck logo
+│   │       ├── LogoIcon.tsx    # SVG "T" arrow logo (currentColor)
 │   │       └── WhatsAppIcon.tsx
 │   ├── i18n/
 │   │   ├── routing.ts          # Locale list, default locale, localePrefix

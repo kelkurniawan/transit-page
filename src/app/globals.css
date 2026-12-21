@@ -54,6 +54,30 @@ body {
     .container { padding: 0 16px; }
 }
 
+/* ===== LAYAR LOADING =====
+   Murni CSS supaya layar ini selalu hilang sendiri walau JS gagal dimuat.
+   Sengaja bukan loading.tsx: Suspense-nya mengubah 404 dan redirect artikel
+   menjadi respons 200. */
+.page-loader {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: grid;
+    place-items: center;
+    background: #ffffff;
+    color: var(--navy);
+    pointer-events: none;
+    animation: page-loader-out 0.25s ease-in 0.55s both;
+}
+.page-loader-icon { width: 96px; height: 96px; overflow: visible; }
+.page-loader .logo-arrow { animation: page-loader-arrow 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes page-loader-arrow {
+    from { transform: translate(-22px, 14px); opacity: 0; }
+}
+@keyframes page-loader-out {
+    to { opacity: 0; visibility: hidden; }
+}
+
 /* ===== NAVBAR ===== */
 .navbar {
     position: fixed;
@@ -1025,6 +1049,7 @@ section { padding: 80px 0; }
     border-bottom: 1px solid rgba(255,255,255,0.1);
     margin-bottom: 24px;
 }
+.footer-brand .logo,
 .footer-brand .logo-text { color: white; }
 .footer-brand p { margin-top: 12px; font-size: 0.9rem; max-width: 320px; line-height: 1.7; }
 .footer h4 { color: white; font-weight: 700; margin-bottom: 16px; font-size: 0.95rem; }
@@ -1575,6 +1600,7 @@ section { padding: 80px 0; }
    .fade-in dimulai dari opacity:0 — beri jalan keluar kalau animasi dimatikan. */
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
+    .page-loader { display: none; }
     .fade-in { opacity: 1; transform: none; transition: none; }
     .hero-float-route,
     .hero-float-stat { animation: none; }
