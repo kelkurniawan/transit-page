@@ -2,17 +2,19 @@
 
 import {useLocale} from 'next-intl';
 import {usePathname, useRouter} from '@/i18n/navigation';
+import {jalurDalam} from '@/lib/jalur';
 
 export default function LanguageSwitcher({
-  slugMap
+  paths
 }: {
   /**
-   * Present only on article pages. Maps each locale to the paired article
-   * slug for that locale (or null when no translation exists). When absent,
-   * the toggle keeps the current pathname as-is (default behavior for every
-   * non-article page).
+   * Present on article and service pages, whose slugs differ per language.
+   * Maps each locale to the full path (without locale prefix) the toggle
+   * opens; the page picks the fallback when there is no paired page. When
+   * absent, the toggle keeps the current pathname, translated by JALUR where
+   * the segment differs.
    */
-  slugMap?: Record<string, string | null>;
+  paths?: Record<string, string>;
 }) {
   const locale = useLocale();
   const pathname = usePathname();
@@ -26,14 +28,7 @@ export default function LanguageSwitcher({
           className={locale === lang ? 'active' : undefined}
           aria-current={locale === lang ? 'true' : undefined}
           aria-label={lang === 'id' ? 'Bahasa Indonesia' : 'English'}
-          onClick={() => {
-            if (!slugMap) {
-              router.replace(pathname, {locale: lang});
-              return;
-            }
-            const target = slugMap[lang];
-            router.replace(target ? `/blog/${target}` : '/blog', {locale: lang});
-          }}
+          onClick={() => router.replace(paths?.[lang] ?? jalurDalam(lang, pathname), {locale: lang})}
         >
           {lang.toUpperCase()}
         </button>

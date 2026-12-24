@@ -4,6 +4,7 @@
     "main": "Main",
     "services": "Services",
     "process": "How to ship",
+    "track": "Track shipment",
     "pools": "Our depots",
     "faq": "FAQ",
     "blog": "Blog",
@@ -32,13 +33,268 @@
       "mobileBar": "Hi, I'd like to request a freight quote.",
       "float": "Hi, I'd like to ask about your freight services.",
       "cta": "Hi, I'd like to start shipping on the Jakarta Bandung route. Could you send me a quote?",
-      "blogPost": "Hi, I just read the article “{title}” on the Transit website and would like to ask about your freight services."
+      "blogPost": "Hi, I just read the article “{title}” on the Transit website and would like to ask about your freight services.",
+      "track": "Hi, I'd like to ask about the status of shipment {number}.",
+      "trackPhoto": "Hi, I'd like to ask about a shipment. Here is a photo of the delivery note.",
+      "trackIdle": "Hi, I'd like to ask about the status of a shipment.",
+      "quoteForm": "Hi, I'd like to request a freight quote.",
+      "quoteSent": "Hi, I've sent request {number}."
     }
   },
   "Hero": {
     "title": "Jakarta Bandung freight, both ways every day",
     "subtitle": "Freight for factories and distributors. We pick up at your warehouse and deliver to the recipient's address.",
     "imageAlt": "Three cargo trucks on a toll road with high-rise buildings behind them"
+  },
+  "Track": {
+    "title": "Where is your cargo?",
+    "intro": "The number and code are printed on the delivery note (surat jalan).",
+    "number": "Delivery note number",
+    "numberEmpty": "Enter the delivery note number.",
+    "code": "Tracking code",
+    "codeHint": "8 letters and digits below the QR code on the delivery note",
+    "codeEmpty": "Enter the tracking code.",
+    "submit": "Track shipment",
+    "busy": "Checking shipment",
+    "retry": "Try again",
+    "wrong": "The number and code don't match. Check the delivery note again. The code never uses the letter O or the digit 0.",
+    "limitedTitle": "Too many attempts",
+    "limitedBody": "Try again at {time} WIB (UTC+7), or send a photo of the delivery note on WhatsApp.",
+    "limitedLink": "Send on WhatsApp",
+    "downTitle": "We can't read the status yet",
+    "downBody": "Our system can't be reached right now. We can check the status for you on WhatsApp.",
+    "ask": "Ask on WhatsApp",
+    "idleTitle": "The status appears here",
+    "note": "The status changes each time the goods are handed over, not from GPS.",
+    "summary": "{from} to {to}, {count, plural, one {# package} other {# packages}}",
+    "departed": "Left {time}",
+    "pending": "Not yet",
+    "replaced": "The delivery note you checked was replaced by this number.",
+    "cancelled": "If nobody has told you about this, ask us on WhatsApp.",
+    "status": {
+      "menunggu_barang": "Shipment registered",
+      "dijemput": "Goods received from the sender",
+      "di_gudang_asal": "At the {from} depot",
+      "dalam_perjalanan": "On the way to {to}",
+      "tiba_gudang_tujuan": "Arrived at the {to} depot",
+      "dalam_pengantaran": "Out for delivery",
+      "siap_diambil": "Ready for collection at the {to} depot",
+      "terkirim": "Delivered",
+      "diambil": "Collected",
+      "dibatalkan": "This delivery note was cancelled",
+      "unknown": "Your shipment is registered"
+    },
+    "stages": {
+      "terbit": "Delivery note issued",
+      "dijemput": "{entry, select, dijemput {Picked up from the sender} diantar_sendiri {Dropped off at the depot by the sender} other {Received from the sender}}",
+      "gudang_asal": "At the {from} depot",
+      "berangkat": "{state, select, sekarang {On the way to {to}} other {Departure to {to}}}",
+      "tiba": "Arrival at the {to} depot",
+      "diantar": "Out for delivery",
+      "siap_diambil": "Ready for collection at the {to} depot",
+      "diterima": "Delivered",
+      "diambil": "Collected",
+      "unknown": "Another step"
+    }
+  },
+  "Quote": {
+    "title": "Request a quote",
+    "intro": "Fill this in once, then see the price breakdown on your private link. No order runs until you agree.",
+    "loading": "Loading options",
+    "loadFailedTitle": "The form can't be opened yet",
+    "loadFailedBody": "Our system can't be reached right now. Try again, or send the cargo details on WhatsApp.",
+    "wrongCount": "{count, plural, one {# field needs fixing} other {# fields need fixing}}",
+    "groups": {
+      "route": "Route",
+      "goods": "Goods",
+      "handover": "Pickup and handover",
+      "payment": "Payment",
+      "contact": "Contact"
+    },
+    "sides": {
+      "JKT": "Greater Jakarta",
+      "BDG": "Greater Bandung"
+    },
+    "pickRegion": "Choose an area",
+    "pickOriginFirst": "Pickup area first",
+    "pickPackaging": "Choose packaging",
+    "routeNote": "Your goods go to our {from} depot, ride the truck to our {to} depot, and are then {handover, select, diambil {collected there by the recipient} other {delivered to the recipient}}.",
+    "regions": {
+      "Kota Bandung": "Bandung City",
+      "Kabupaten Bandung": "Bandung Regency",
+      "Bandung Barat": "West Bandung",
+      "Serpong atau BSD": "Serpong or BSD"
+    },
+    "packaging": {
+      "Dus/karton": "Box/carton",
+      "Karung": "Sack",
+      "Palet": "Pallet",
+      "Peti kayu": "Wooden crate",
+      "Krat": "Plastic crate",
+      "Drum": "Drum",
+      "Jeriken": "Jerry can",
+      "Roll/gulungan": "Roll",
+      "Bal": "Bale",
+      "Lainnya": "Other"
+    },
+    "fields": {
+      "kotaAsal": "Picked up in",
+      "kotaTujuan": "Received in",
+      "namaBarang": "Type of goods",
+      "kemasan": "Packaging",
+      "koli": "Number of packages",
+      "beratKg": "Estimated weight (kg)",
+      "tanggalSiap": "Ready to ship on",
+      "caraMasuk": "How the goods reach our depot",
+      "alamatJemput": "Pickup address",
+      "caraSerah": "How the goods are received",
+      "namaPenerima": "{as, select, penerima {Sender company} other {Recipient company}}",
+      "alamatTujuan": "Delivery address",
+      "caraBayar": "Choose how to pay",
+      "sebagai": "You are the",
+      "namaPerusahaan": "Company name",
+      "namaKontak": "Your name",
+      "email": "Email (optional)",
+      "wa": "WhatsApp number"
+    },
+    "choices": {
+      "dijemput": {
+        "label": "Transit picks up",
+        "hint": "The truck comes to {as, select, penerima {the sender's} other {your}} address"
+      },
+      "diantar_sendiri": {
+        "label": "{as, select, penerima {The sender drops off} other {I drop off}}",
+        "hint": "At our {from, select, none {} other {{from} }}depot"
+      },
+      "diantar": {
+        "label": "Delivered to an address",
+        "hint": "To the recipient's door"
+      },
+      "diambil": {
+        "label": "Collected at the depot",
+        "hint": "{to, select, none {Destination} other {{to}}} depot"
+      },
+      "di_muka": {
+        "label": "In advance",
+        "hint": "Paid before loading"
+      },
+      "setelah_terkirim": {
+        "label": "After delivery",
+        "hint": "By invoice"
+      },
+      "di_gudang": {
+        "label": "At the depot",
+        "hint": "When goods are collected"
+      },
+      "pengirim": {
+        "label": "Sender"
+      },
+      "penerima": {
+        "label": "Recipient"
+      }
+    },
+    "errors": {
+      "kotaAsal": "Choose where the goods are picked up.",
+      "kotaTujuan": "Choose where the goods are received.",
+      "namaBarang": "Enter the type of goods, for example bottled drinks.",
+      "kemasan": "Choose the packaging.",
+      "koli": "Enter the number in digits, for example 20.",
+      "beratKg": "Enter the weight in kg, for example 3000.",
+      "tanggalSiap": "Choose a date from today up to one year ahead.",
+      "caraMasuk": "Choose how the goods reach our depot.",
+      "alamatJemput": "Enter the pickup address.",
+      "caraSerah": "Choose how the goods are received.",
+      "namaPenerima": "Enter the company name.",
+      "alamatTujuan": "Enter the delivery address.",
+      "caraBayar": "Paying at the depot is only for goods collected at the depot.",
+      "sebagai": "Choose one.",
+      "namaPerusahaan": "Enter your company name.",
+      "namaKontak": "Enter your name.",
+      "email": "Check the email address, for example name@company.com.",
+      "wa": "Enter an Indonesian WhatsApp number, for example 0812 0000 0000.",
+      "waPendek": "This number is too short. Example: 0812 0000 0000."
+    },
+    "preferWa": "I'd rather use WhatsApp",
+    "sendWa": "Send on WhatsApp",
+    "ask": "Ask on WhatsApp",
+    "retry": "Try again",
+    "reviewTitle": "Check before you send",
+    "change": "Change",
+    "changeRow": "Change {row}",
+    "review": {
+      "button": "Check my request",
+      "route": "Route",
+      "goods": "Goods",
+      "ready": "Ready to ship",
+      "pickup": "Pickup",
+      "handover": "Handover",
+      "payment": "Payment",
+      "contact": "Contact",
+      "routeValue": "{from} to {to}",
+      "goodsValue": "{goods}, {count, plural, one {# package} other {# packages}} ({packaging}), about {kg, number} kg",
+      "dijemput": "Transit picks up at {company}, {address}",
+      "diantar_sendiri": "{company} drops off at our {hub} depot",
+      "diantar": "Delivered to {company}, {address}",
+      "diambil": "{company} collects at our {hub} depot",
+      "di_muka": "In advance, paid before loading",
+      "setelah_terkirim": "After delivery, by invoice",
+      "di_gudang": "At the depot, when the goods are collected",
+      "contactValue": "{name}, {company} ({as, select, penerima {recipient} other {sender}})"
+    },
+    "botChecking": "Checking that you're not a robot",
+    "botPassed": "Not a robot, checked",
+    "botBy": "Checked by Cloudflare Turnstile",
+    "botFailed": "The robot check didn't load",
+    "botFailedBody": "Check your internet connection, then try again.",
+    "send": "Send request",
+    "sending": "Sending request",
+    "sendAgain": "Send again",
+    "sendNote": "Sending a request does not create an order, and there is no charge yet.",
+    "notices": {
+      "down": {
+        "title": "No answer from our system yet",
+        "body": "Your answers are still here. Send again, and the request won't be recorded twice."
+      },
+      "limited": {
+        "title": "Too many requests",
+        "body": "Try again at {time} WIB (UTC+7), or send it on WhatsApp."
+      },
+      "bot": {
+        "title": "The robot check needs another run",
+        "body": "Wait until the check finishes, then send again."
+      },
+      "duplicate": {
+        "title": "This request already reached us",
+        "body": "We already received an earlier request from this page. Ask for its private link on WhatsApp, or send again if this is a new request."
+      }
+    },
+    "afterTitle": "After you send it",
+    "sentNext": "What happens next",
+    "next": [
+      {
+        "title": "We check the route and the goods",
+        "desc": "An admin works out the price, not an automated system."
+      },
+      {
+        "title": "The price appears on your private link",
+        "desc": "With a full cost breakdown."
+      },
+      {
+        "title": "You agree or ask for changes",
+        "desc": "We only pick up after you accept the price."
+      }
+    ],
+    "sentTitle": "We have your request",
+    "sentNumber": "Request number",
+    "sentLink": "Your private link",
+    "sentLinkHint": "Save this link. The price and the request status can only be seen there.",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "copyFailed": "The link wasn't copied. The text is selected, so copy it from the box above.",
+    "open": "Open my request",
+    "startOver": "Start a new request",
+    "startOverNote": "Copy the link above before you start a new request, because this page will no longer show it.",
+    "sentWarning": "Anyone with this link can open your request. Any questions?"
   },
   "About": {
     "text": "Since 2001 we have carried raw materials, finished goods and shop stock between Jakarta and Bandung. 99% of shipments arrive on time, 0% arrive damaged."
@@ -176,6 +432,14 @@
     "blog": {
       "title": "Freight & Logistics Tips Jakarta Bandung",
       "description": "Read articles and tips about freight forwarding, shipping, logistics, and cargo transport on the Jakarta-Bandung route from Transit."
+    },
+    "lacak": {
+      "title": "Track a Jakarta Bandung Shipment",
+      "description": "See where your Jakarta Bandung shipment is, using the number and tracking code printed on your Transit delivery note."
+    },
+    "permintaan": {
+      "title": "Request a Jakarta Bandung Freight Quote",
+      "description": "Enter the route, the goods, and how they are picked up and handed over. A Transit admin prices it, you see the breakdown on your private link, and we only pick up after you agree."
     }
   },
   "Schema": {

@@ -9,6 +9,14 @@ All notable changes to the Transit website project.
 Perubahan yang sudah diimplementasikan tapi belum di-deploy ke production.
 
 ### Added
+- **Cek kiriman dan formulir penawaran (ID + EN)**, tersambung ke ERP lewat `ERP_URL` dan `ERP_KUNCI`:
+  - Section "Barang Anda sampai mana?" di beranda, halaman `/lacak` dan `/en/track`, serta tautan di
+    menu, hero, dan footer.
+  - Formulir `/permintaan` dan `/en/request` dengan layar periksa, Cloudflare Turnstile, dan link pribadi.
+    Tombol "Minta penawaran" membuka formulir ini, dan WhatsApp tetap tersedia di dalamnya.
+  - Browser hanya memanggil `/api/erp/*`. Alamat dan kunci ERP tidak pernah sampai ke browser.
+  - Kalau salah satu env kosong, semuanya tidak tampil dan tombolnya membuka WhatsApp seperti sebelumnya.
+  - Event analitik baru `shipment_check` dan `quote_request_submit`, tanpa data pribadi.
 - **Preview link media sosial baru**: `og-id.jpg` dan `og-en.jpg` menggantikan `og-image.jpg`.
   Logo dan teks berada di tengah supaya tetap utuh saat WhatsApp memotong gambar jadi kotak.
   Judul dan deskripsi share ditulis ulang, dan kartu X mengikuti `openGraph` tiap halaman.
@@ -36,6 +44,8 @@ Perubahan yang sudah diimplementasikan tapi belum di-deploy ke production.
   14 artikel)).
 
 ### Fixed
+- **Tombol ID/EN di halaman layanan** membuka halaman pasangannya. Sebelumnya `/en/layanan/<slug>` dan
+  `/services/<slug>`, yang keduanya 404.
 - **🔴 Cross-locale slug 404** — next-intl mendeteksi `Accept-Language: en` dan meredirect
   URL Indonesia tanpa prefix ke `/en/...`; untuk artikel ini menghasilkan
   `/en/blog/<slug-indonesia>` yang 404 karena slug ID dan EN sengaja berbeda.

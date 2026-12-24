@@ -1,11 +1,11 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { waLink } from "@/lib/whatsapp";
+import { erpAktif } from "@/lib/erp";
+import QuoteLink from "./QuoteLink";
 
 export default function Hero() {
   const t = useTranslations("Hero");
   const tNav = useTranslations("Nav");
-  const tWa = useTranslations("WhatsApp");
 
   return (
     <section className="hero" id="hero">
@@ -23,14 +23,10 @@ export default function Hero() {
       <div className="hero-content">
         <h1>{t("title")}</h1>
         <p>{t("subtitle")}</p>
-        <a
-          href={waLink(tWa("prefill.hero"))}
-          className="btn btn-primary btn-lg hero-cta"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {tNav("quote")}
-        </a>
+        <div className="hero-actions">
+          <QuoteLink prefill="hero" className="btn btn-primary btn-lg hero-cta" />
+          {erpAktif() ? <a href="#cek" className="text-link">{tNav("track")}</a> : null}
+        </div>
       </div>
     </section>
   );
