@@ -122,10 +122,13 @@ export default async function RootLayout({
     hasMap: "https://www.google.com/maps?cid=7213026111403762655",
     areaServed: [
       { "@type": "City", name: "Jakarta" },
+      { "@type": "City", name: "Depok" },
+      { "@type": "City", name: "Bogor" },
       { "@type": "City", name: "Tangerang" },
       { "@type": "City", name: "Serpong" },
       { "@type": "City", name: "BSD" },
       { "@type": "City", name: "Bekasi" },
+      { "@type": "City", name: "Cikarang" },
       { "@type": "City", name: "Bandung" },
     ],
     serviceType: [

@@ -4,8 +4,8 @@
 
 **Company:** PT Transit Mega Raja (brand name: **Transit**)
 **Industry:** B2B Freight / Logistics
-**Route:** Two-way / bidirectional — Jakarta, Tangerang, Serpong (BSD), Bekasi ⇄ Bandung Raya (land transport only)
-**Coverage:** Bidirectional. Jabodetabek side — Jakarta, Tangerang, Serpong, BSD, Bekasi · Bandung side — Kota Bandung, Kab. Bandung, Bandung Barat. **Both regions serve as pickup AND delivery.**
+**Route:** Two-way / bidirectional — Jabodetabek incl. Cikarang ⇄ Bandung Raya (land transport only)
+**Coverage:** Bidirectional. Jabodetabek side — Jakarta, Depok, Bogor, Tangerang, Serpong, BSD, Bekasi, Cikarang · Bandung side — Kota Bandung, Kab. Bandung, Bandung Barat. **Both regions serve as pickup AND delivery.**
 **Operating since:** 2001
 **Target customers:** Factories, distributors, B2B businesses
 
@@ -14,9 +14,9 @@
 The operation is **hub-and-spoke**, not a mesh of point-to-point routes:
 
 - **Line-haul (trunk):** Jakarta ⇄ Bandung, genuinely **two-way**. Both directions are real freight movements, run daily. This is the only long-distance leg.
-- **Spokes:** the surrounding areas are served as **pickup and delivery from the pools/warehouses** in Jakarta and Bandung — Jabodetabek side: Tangerang, Serpong, BSD, Bekasi · Bandung side: Kota Bandung, Kabupaten Bandung, Bandung Barat.
+- **Spokes:** the surrounding areas are served as **pickup and delivery from the pools/warehouses** in Jakarta and Bandung — Jabodetabek side: Depok, Bogor, Tangerang, Serpong, BSD, Bekasi, Cikarang · Bandung side: Kota Bandung, Kabupaten Bandung, Bandung Barat.
 
-**Copy constraint:** never imply direct point-to-point trucking between a spoke and the far city (e.g. a dedicated Bandung → Bekasi truck). The accurate framing is *line-haul between the two cities, plus local pickup/delivery around each pool*. A shipment from Bandung to Bekasi rides the Bandung → Jakarta line-haul and is delivered on to Bekasi from the Jakarta side. Two-way claims about the **Jakarta ⇄ Bandung route itself** are always true and must appear in **both** languages; two-way claims about a **spoke** must be phrased so they resolve back to the line-haul. Do not invent capability beyond this when writing new articles.
+**Copy constraint:** never imply direct point-to-point trucking between a spoke and the far city (e.g. a dedicated Bandung → Bekasi truck). The accurate framing is *line-haul between the two cities, plus local pickup/delivery around each pool*. A shipment from Bandung to Bekasi rides the Bandung → Jakarta line-haul and is delivered on to Bekasi from the Jakarta side. Two-way claims about the **Jakarta ⇄ Bandung route itself** are always true and must appear in **both** languages; two-way claims about a **spoke** must be phrased so they resolve back to the line-haul. Do not invent capability beyond this when writing new articles. Cikarang, Depok and Bogor are **expansion targets** (Dec 2026): say we serve them, never claim existing customers or long experience there.
 
 ## Tech Stack
 

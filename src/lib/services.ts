@@ -59,6 +59,8 @@ export const SERVICE_SEGMENT: Record<string, string> = {
 
 const AREA_SERVED = [
   "Jakarta",
+  "Depok",
+  "Bogor",
   "Tangerang",
   "Serpong",
   "BSD",
@@ -78,10 +80,10 @@ const id: ServiceContent[] = [
     slug: "ekspedisi-jakarta-bandung",
     h1: "Jasa Ekspedisi Jakarta ke Bandung untuk Kebutuhan Bisnis",
     lead:
-      "Angkutan barang darat dari Jakarta, Tangerang, Serpong, BSD, dan Bekasi menuju Bandung Raya. Jadwal harian, pickup dari gudang Anda, antar sampai alamat penerima.",
+      "Angkutan barang darat dari Jabodetabek, termasuk Tangerang, Serpong, BSD, Bekasi, dan Cikarang, menuju Bandung Raya. Jadwal harian, pickup dari gudang Anda, antar sampai alamat penerima.",
     metaTitle: "Jasa Ekspedisi Jakarta Bandung: Angkutan Barang B2B",
     metaDescription:
-      "Jasa ekspedisi dan angkutan barang Jakarta ke Bandung untuk pabrik dan distributor. Layanan reguler, ekspres, dan kontrak. Pickup dari Jakarta, Tangerang, Serpong, BSD, dan Bekasi.",
+      "Jasa ekspedisi dan angkutan barang Jakarta ke Bandung untuk pabrik dan distributor. Layanan reguler, ekspres, dan kontrak. Pickup di Jabodetabek, termasuk Serpong, BSD, dan Cikarang.",
     serviceName: "Jasa Ekspedisi Jakarta ke Bandung",
     serviceType: "Jasa angkutan barang darat",
     sections: [
@@ -95,12 +97,13 @@ const id: ServiceContent[] = [
       {
         heading: "Area Pickup di Sisi Jakarta",
         body: [
-          "Pengambilan barang dilakukan dari pool kami di Jakarta Pusat dan menjangkau seluruh Jabodetabek bagian barat dan timur.",
+          "Pengambilan barang dilakukan dari pool kami di Jakarta Pusat dan menjangkau Jabodetabek.",
         ],
         bullets: [
           "**Jakarta:** seluruh wilayah DKI",
           "**Tangerang, Serpong, dan BSD:** kawasan pergudangan dan area bisnis",
           "**Bekasi:** Kota Bekasi, Cikarang, Cibitung, Tambun, termasuk kawasan industri Jababeka, MM2100, EJIP, dan Delta Silicon",
+          "**Depok dan Bogor:** konfirmasikan alamatnya saat meminta penawaran",
         ],
       },
       {
@@ -135,7 +138,7 @@ const id: ServiceContent[] = [
       },
       {
         q: "Apakah bisa pickup dari kawasan industri di Bekasi dan Cikarang?",
-        a: "Bisa. Kami rutin masuk ke Jababeka, MM2100, EJIP, Delta Silicon, dan kawasan industri Cibitung. Tim kami sudah terbiasa dengan prosedur gerbang dan dokumen yang biasanya diminta di kawasan industri.",
+        a: "Bisa. Kami melayani pickup di Jababeka, MM2100, EJIP, Delta Silicon, dan kawasan industri Cibitung. Beri tahu kami prosedur gerbang dan dokumen yang diminta di lokasi Anda, supaya bisa disiapkan sebelum truk berangkat.",
       },
       {
         q: "Berapa tarifnya?",
@@ -161,7 +164,7 @@ const id: ServiceContent[] = [
       "Jalur utama kami berjalan dua arah setiap hari. Keberangkatan dari Bandung punya jadwal tetap dan armada yang sudah dialokasikan, bukan sekadar muatan balik.",
     metaTitle: "Jasa Ekspedisi Bandung Jakarta: Cargo Dua Arah",
     metaDescription:
-      "Jasa ekspedisi dan cargo dari Bandung ke Jakarta dengan jadwal harian. Pickup dari Kota Bandung, Kabupaten Bandung, Bandung Barat, dan Cimahi. Antar sampai Jakarta, Tangerang, BSD, dan Bekasi.",
+      "Jasa ekspedisi dan cargo dari Bandung ke Jakarta dengan jadwal harian. Pickup dari Kota Bandung, Kabupaten Bandung, Bandung Barat, dan Cimahi. Antar sampai Jabodetabek.",
     serviceName: "Jasa Ekspedisi Bandung ke Jakarta",
     serviceType: "Jasa angkutan barang darat",
     sections: [
@@ -188,7 +191,7 @@ const id: ServiceContent[] = [
         heading: "Pengantaran di Sisi Jakarta",
         body: [
           "Untuk alamat di dalam Jakarta, barang diantar langsung dari pool Jakarta.",
-          "Untuk tujuan Tangerang, Serpong, BSD, atau Bekasi, perlu kami jelaskan apa adanya: kami tidak menjalankan truk langsung dari Bandung ke kota-kota tersebut. Barang ikut jalur utama Bandung–Jakarta sampai pool Jakarta, lalu diantar ke alamat tujuan dari sisi Jakarta. Pengiriman tetap sampai alamat penerima, hanya saja umumnya perlu tambahan setengah sampai satu hari kerja dan ada komponen pengantaran lanjutan yang dihitung terpisah.",
+          "Untuk tujuan Tangerang, Serpong, BSD, Bekasi, Depok, atau Bogor, perlu kami jelaskan apa adanya: kami tidak menjalankan truk langsung dari Bandung ke kota-kota tersebut. Barang ikut jalur utama Bandung–Jakarta sampai pool Jakarta, lalu diantar ke alamat tujuan dari sisi Jakarta. Pengiriman tetap sampai alamat penerima, hanya saja umumnya perlu tambahan setengah sampai satu hari kerja dan ada komponen pengantaran lanjutan yang dihitung terpisah.",
         ],
       },
       {
@@ -356,7 +359,7 @@ const id: ServiceContent[] = [
     faq: [
       {
         q: "Bisa pickup di dalam kawasan Jababeka atau MM2100?",
-        a: "Bisa. Kami rutin masuk ke Jababeka, MM2100, EJIP, Delta Silicon, dan kawasan industri Cibitung. Beri tahu kami prosedur gerbang di lokasi Anda sebelum jadwal pickup.",
+        a: "Bisa. Kami melayani pickup di Jababeka, MM2100, EJIP, Delta Silicon, dan kawasan industri Cibitung. Beri tahu kami prosedur gerbang di lokasi Anda sebelum jadwal pickup.",
       },
       {
         q: "Berapa lama pengiriman dari Cikarang ke Bandung?",
@@ -386,10 +389,10 @@ const en: ServiceContent[] = [
     slug: "jakarta-bandung-freight",
     h1: "Jakarta to Bandung Freight Services for Business",
     lead:
-      "Road freight from Jakarta, Tangerang, Serpong, BSD, and Bekasi into Greater Bandung. Daily schedule, collection from your warehouse, delivery to the recipient's address.",
+      "Road freight from Greater Jakarta, including Tangerang, Serpong, BSD, Bekasi, and Cikarang, into Greater Bandung. Daily schedule, collection from your warehouse, delivery to the recipient's address.",
     metaTitle: "Jakarta Bandung Freight Service: B2B Road Transport",
     metaDescription:
-      "Freight and cargo services from Jakarta to Bandung for factories and distributors. Regular, express, and contract options. Pickup across Jakarta, Tangerang, Serpong, BSD, and Bekasi.",
+      "Freight and cargo services from Jakarta to Bandung for factories and distributors. Regular, express, and contract options. Pickup across Greater Jakarta, including Serpong, BSD, and Cikarang.",
     serviceName: "Jakarta to Bandung Freight Service",
     serviceType: "Road freight service",
     sections: [
@@ -403,12 +406,13 @@ const en: ServiceContent[] = [
       {
         heading: "Pickup Areas on the Jakarta Side",
         body: [
-          "Collections run out of our depot in Central Jakarta, covering Greater Jakarta east and west.",
+          "Collections run out of our depot in Central Jakarta, covering Greater Jakarta.",
         ],
         bullets: [
           "**Jakarta:** all of DKI",
           "**Tangerang, Serpong, and BSD:** warehousing and business districts",
           "**Bekasi:** Bekasi City, Cikarang, Cibitung, Tambun, including the Jababeka, MM2100, EJIP, and Delta Silicon industrial estates",
+          "**Depok and Bogor:** confirm the address when you ask for a quote",
         ],
       },
       {
@@ -443,7 +447,7 @@ const en: ServiceContent[] = [
       },
       {
         q: "Can you collect from the industrial estates in Bekasi and Cikarang?",
-        a: "Yes. We run regularly into Jababeka, MM2100, EJIP, Delta Silicon, and the Cibitung industrial area. Our team is familiar with the gate procedures and the documentation these estates usually ask for.",
+        a: "Yes. We offer pickup in Jababeka, MM2100, EJIP, Delta Silicon, and the Cibitung industrial area. Tell us the gate procedure and the documents your site asks for, so everything is ready before the truck leaves.",
       },
       {
         q: "What does it cost?",
@@ -469,7 +473,7 @@ const en: ServiceContent[] = [
       "Our line-haul runs both ways, every day. Departures from Bandung have a fixed schedule and vehicles already allocated to them, rather than being treated as backhaul.",
     metaTitle: "Bandung Jakarta Freight Service: Two-Way Cargo",
     metaDescription:
-      "Freight and cargo from Bandung to Jakarta on a daily schedule. Pickup across Bandung City, Bandung Regency, West Bandung, and Cimahi. Delivery to Jakarta, Tangerang, BSD, and Bekasi.",
+      "Freight and cargo from Bandung to Jakarta on a daily schedule. Pickup across Bandung City, Bandung Regency, West Bandung, and Cimahi. Delivery across Greater Jakarta.",
     serviceName: "Bandung to Jakarta Freight Service",
     serviceType: "Road freight service",
     sections: [
@@ -494,7 +498,7 @@ const en: ServiceContent[] = [
         heading: "Delivery on the Jakarta Side",
         body: [
           "For addresses inside Jakarta, goods are delivered straight from our Jakarta depot.",
-          "For destinations in Tangerang, Serpong, BSD, or Bekasi, here it is plainly: we don't run direct trucks from Bandung to those cities. Consignments travel on the Bandung–Jakarta line-haul to our Jakarta depot and are then delivered onward from the Jakarta side. Delivery still reaches the recipient's address; it generally needs another half to one business day, and there's an onward-delivery component priced separately.",
+          "For destinations in Tangerang, Serpong, BSD, Bekasi, Depok, or Bogor, here it is plainly: we don't run direct trucks from Bandung to those cities. Consignments travel on the Bandung–Jakarta line-haul to our Jakarta depot and are then delivered onward from the Jakarta side. Delivery still reaches the recipient's address; it generally needs another half to one business day, and there's an onward-delivery component priced separately.",
         ],
       },
       {
@@ -662,7 +666,7 @@ const en: ServiceContent[] = [
     faq: [
       {
         q: "Can you collect inside Jababeka or MM2100?",
-        a: "Yes. We run regularly into Jababeka, MM2100, EJIP, Delta Silicon, and the Cibitung industrial area. Tell us the gate procedure at your site before the scheduled pickup.",
+        a: "Yes. We offer pickup in Jababeka, MM2100, EJIP, Delta Silicon, and the Cibitung industrial area. Tell us the gate procedure at your site before the scheduled pickup.",
       },
       {
         q: "How long does Cikarang to Bandung shipping take?",
