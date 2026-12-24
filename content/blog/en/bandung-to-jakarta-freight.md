@@ -18,6 +18,8 @@ Our Jakarta ⇄ Bandung line-haul departs both ways, every day. Departures from 
 
 **Read also:** [Freight Shipping from Bekasi to Bandung: Routes, Timing, and Rates](/en/blog/bekasi-to-bandung-shipping) · [Jakarta-Bandung Land Transportation: A Trusted Logistics Solution for Business](/en/blog/jakarta-bandung-land-transportation)
 
+**Related service:** [Bandung to Jakarta Freight Service](/en/services/bandung-jakarta-freight)
+
 ## Where We Collect From
 
 Pickups run out of our depot on Jl. Caringin in Bandung City.

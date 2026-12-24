@@ -21,6 +21,8 @@ Packing yang benar melindungi barang dari semua kondisi ini sekaligus mempermuda
 
 **Baca juga:** [Checklist Lengkap Persiapan Pengiriman Cargo Bulk Jakarta-Bandung](/blog/checklist-pengiriman-cargo-bulk-jakarta-bandung) · [8 Tips Hemat Biaya Angkutan Barang Jakarta-Bandung untuk Bisnis](/blog/tips-hemat-angkutan-barang-jakarta-bandung)
 
+**Layanan terkait:** [Jasa Ekspedisi Jakarta ke Bandung](/layanan/ekspedisi-jakarta-bandung)
+
 ## Prinsip Dasar Packing Cargo
 
 Sebelum masuk ke teknis, pahami tiga prinsip dasar:

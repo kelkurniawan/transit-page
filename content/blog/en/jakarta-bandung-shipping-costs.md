@@ -14,6 +14,8 @@ In this guide, we'll walk through the factors that affect shipping costs, give y
 
 **Read also:** [8 Tips to Cut Jakarta-Bandung Freight Costs for Your Business](/en/blog/tips-to-cut-jakarta-bandung-freight-costs) · [FTL vs LTL: Choosing the Right Truckload Type for Your Business](/en/blog/ftl-vs-ltl-choosing-the-right-truckload)
 
+**Related service:** [Jakarta to Bandung Freight Service](/en/services/jakarta-bandung-freight)
+
 ## Factors That Affect Shipping Costs
 
 ### 1. Weight and Volume

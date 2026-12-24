@@ -16,6 +16,8 @@ Transit solves that: **door-to-door freight service connecting Tangerang, Serpon
 
 **Read also:** [Freight Shipping from Bekasi to Bandung: Routes, Timing, and Rates](/en/blog/bekasi-to-bandung-shipping) · [How Long Does Shipping from Jakarta to Bandung Take? A Complete Timeline](/en/blog/how-long-does-jakarta-to-bandung-shipping-take)
 
+**Related service:** [Jakarta to Bandung Freight Service](/en/services/jakarta-bandung-freight)
+
 ## Pickup Areas We Cover in the Western Jakarta Corridor
 
 ### Tangerang

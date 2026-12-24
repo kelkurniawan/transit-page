@@ -21,6 +21,8 @@ Artikel ini ditulis khusus untuk bisnis seperti Anda: pabrik, manufaktur, distri
 
 **Baca juga:** [Layanan Ekspedisi Reguler, Ekspres, dan Kontrak: Mana yang Tepat untuk Bisnis?](/blog/perbedaan-ekspedisi-reguler-ekspres-kontrak) · [Checklist Lengkap Persiapan Pengiriman Cargo Bulk Jakarta-Bandung](/blog/checklist-pengiriman-cargo-bulk-jakarta-bandung)
 
+**Layanan terkait:** [Jasa Ekspedisi Cikarang ke Bandung](/layanan/ekspedisi-cikarang-bandung)
+
 ## Tantangan Logistik yang Dihadapi Bisnis di Koridor Jakarta-Bandung
 
 ### Kebutuhan Pengiriman yang Tidak Bisa Ditunda

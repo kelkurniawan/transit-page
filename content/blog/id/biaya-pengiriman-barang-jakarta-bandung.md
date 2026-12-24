@@ -14,6 +14,8 @@ Dalam panduan ini, kami akan menjelaskan faktor-faktor yang mempengaruhi biaya p
 
 **Baca juga:** [8 Tips Hemat Biaya Angkutan Barang Jakarta-Bandung untuk Bisnis](/blog/tips-hemat-angkutan-barang-jakarta-bandung) · [FTL vs LTL: Memilih Jenis Muatan Truk yang Tepat untuk Bisnis Anda](/blog/ftl-vs-ltl-memilih-muatan-truk-untuk-bisnis)
 
+**Layanan terkait:** [Jasa Ekspedisi Jakarta ke Bandung](/layanan/ekspedisi-jakarta-bandung)
+
 ## Faktor-Faktor yang Mempengaruhi Biaya Pengiriman
 
 ### 1. Berat dan Volume Barang

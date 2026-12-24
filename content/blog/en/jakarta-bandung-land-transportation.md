@@ -14,6 +14,8 @@ Among the various transport modes available, **land transportation remains the b
 
 **Read also:** [5 Benefits of Using Land Freight for Jakarta-Bandung Shipping](/en/blog/benefits-of-land-freight-jakarta-bandung) · [How Long Does Shipping from Jakarta to Bandung Take? A Complete Timeline](/en/blog/how-long-does-jakarta-to-bandung-shipping-take)
 
+**Related service:** [Jakarta to Bandung Freight Service](/en/services/jakarta-bandung-freight)
+
 ## Advantages of Shipping by Land
 
 ### 1. Pickup and Delivery Flexibility

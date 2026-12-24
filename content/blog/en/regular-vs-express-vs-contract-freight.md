@@ -14,6 +14,8 @@ Most people jump straight to asking about price without understanding the fundam
 
 **Read also:** [How to Choose the Right Jakarta-Bandung Freight Service](/en/blog/how-to-choose-a-jakarta-bandung-freight-service) · [B2B Logistics in Jakarta-Bandung: A Guide for Factories and Distributors](/en/blog/b2b-logistics-jakarta-bandung-for-factories)
 
+**Related service:** [Jakarta to Bandung Freight Service](/en/services/jakarta-bandung-freight)
+
 ## Regular Service: The Workhorse for Planned Shipments
 
 Regular service is the standard shipping option: available every business day, the most economical rate, and suited to most business needs.

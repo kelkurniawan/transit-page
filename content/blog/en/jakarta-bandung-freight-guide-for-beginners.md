@@ -14,6 +14,8 @@ This guide is written specifically for you if you're using a professional freigh
 
 **Read also:** [How to Choose the Right Jakarta-Bandung Freight Service](/en/blog/how-to-choose-a-jakarta-bandung-freight-service) · [Jakarta-Bandung Shipping Cost Guide 2026: Factors and Price Estimates](/en/blog/jakarta-bandung-shipping-costs)
 
+**Related service:** [Jakarta to Bandung Freight Service](/en/services/jakarta-bandung-freight)
+
 ## What's the Difference Between Cargo Freight and a Regular Courier?
 
 Before you start, it's worth understanding this difference so you know what to expect.

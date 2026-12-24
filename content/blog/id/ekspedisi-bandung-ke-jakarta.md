@@ -18,6 +18,8 @@ Jalur utama kami Jakarta ⇄ Bandung berangkat dua arah setiap hari. Keberangkat
 
 **Baca juga:** [Jasa Pengiriman Barang dari Bekasi ke Bandung: Rute, Waktu, dan Tarif](/blog/pengiriman-barang-bekasi-ke-bandung) · [Transportasi Darat Jakarta Bandung: Solusi Logistik Terpercaya untuk Bisnis](/blog/transportasi-darat-jakarta-bandung)
 
+**Layanan terkait:** [Jasa Ekspedisi Bandung ke Jakarta](/layanan/ekspedisi-bandung-jakarta)
+
 ## Dari Mana Saja Kami Ambil Barang
 
 Pengambilan dilakukan dari pool kami di Jl. Caringin, Kota Bandung.

@@ -32,6 +32,8 @@ LTL berarti barang Anda **digabung dengan pengiriman lain** dalam satu truk yang
 
 **Baca juga:** [Checklist Lengkap Persiapan Pengiriman Cargo Bulk Jakarta-Bandung](/blog/checklist-pengiriman-cargo-bulk-jakarta-bandung) · [Panduan Biaya Pengiriman Barang Jakarta Bandung 2026: Faktor dan Estimasi Harga](/blog/biaya-pengiriman-barang-jakarta-bandung)
 
+**Layanan terkait:** [Sewa Truk Jakarta-Bandung](/layanan/sewa-truk-jakarta-bandung)
+
 ## Perbandingan FTL vs LTL
 
 | Aspek | FTL | LTL |

@@ -14,6 +14,8 @@ Many of these companies ship to Bandung on a regular basis, sending finished goo
 
 **Read also:** [Freight Shipping from Tangerang, Serpong, and BSD to Bandung](/en/blog/tangerang-serpong-bsd-to-bandung-shipping) · [How Long Does Shipping from Jakarta to Bandung Take? A Complete Timeline](/en/blog/how-long-does-jakarta-to-bandung-shipping-take)
 
+**Related service:** [Cikarang to Bandung Freight Service](/en/services/cikarang-bandung-freight)
+
 ## Our Pickup Areas in Bekasi
 
 Transit covers pickup across all of Bekasi, including:

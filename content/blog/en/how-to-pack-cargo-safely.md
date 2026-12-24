@@ -21,6 +21,8 @@ Correct packing protects your goods against all of these at once, and makes load
 
 **Read also:** [The Complete Bulk Cargo Shipping Checklist for Jakarta-Bandung](/en/blog/bulk-cargo-shipping-checklist-jakarta-bandung) · [8 Tips to Cut Jakarta-Bandung Freight Costs for Your Business](/en/blog/tips-to-cut-jakarta-bandung-freight-costs)
 
+**Related service:** [Jakarta to Bandung Freight Service](/en/services/jakarta-bandung-freight)
+
 ## The Basic Principles of Cargo Packing
 
 Before getting into technique, understand three basic principles:

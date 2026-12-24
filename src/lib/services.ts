@@ -18,7 +18,8 @@
 export type ServiceKey =
   | "jakarta-bandung"
   | "bandung-jakarta"
-  | "sewa-truk";
+  | "sewa-truk"
+  | "cikarang";
 
 export interface ServiceSection {
   heading: string;
@@ -62,6 +63,7 @@ const AREA_SERVED = [
   "Serpong",
   "BSD",
   "Bekasi",
+  "Cikarang",
   "Kota Bandung",
   "Kabupaten Bandung",
   "Bandung Barat",
@@ -293,6 +295,89 @@ const id: ServiceContent[] = [
       "Halo, saya ingin menanyakan sewa truk untuk rute Jakarta-Bandung.",
     relatedHeading: "Layanan lainnya",
   },
+  {
+    key: "cikarang",
+    slug: "ekspedisi-cikarang-bandung",
+    h1: "Jasa Ekspedisi Cikarang ke Bandung untuk Pabrik",
+    lead:
+      "Pickup dari pabrik dan gudang di kawasan industri Cikarang, lalu antar sampai alamat penerima di Bandung Raya. Bisa per koli, per palet, atau satu truk penuh.",
+    metaTitle: "Jasa Ekspedisi Cikarang Bandung untuk Pabrik",
+    metaDescription:
+      "Jasa ekspedisi Cikarang ke Bandung untuk pabrik dan distributor. Pickup di Jababeka, MM2100, EJIP, dan Delta Silicon. Layanan reguler, ekspres, dan kontrak.",
+    serviceName: "Jasa Ekspedisi Cikarang ke Bandung",
+    serviceType: "Jasa angkutan barang darat",
+    sections: [
+      {
+        heading: "Kawasan Industri yang Kami Jemput",
+        bullets: [
+          "**Cikarang:** Jababeka, EJIP, dan Delta Silicon",
+          "**Cikarang Barat dan Cibitung:** MM2100 dan kawasan industri Cibitung",
+          "**Tambun:** area bisnis dan industri",
+          "**Karawang:** beberapa titik di perbatasan Bekasi, konfirmasikan alamatnya dulu",
+        ],
+      },
+      {
+        heading: "Bagaimana Barang Sampai ke Bandung",
+        body: [
+          "Pickup di Cikarang ditangani dari sisi Jakarta. Barang lalu ikut jalur utama Jakarta ke Bandung yang berangkat setiap hari, dan diantar ke alamat penerima dari pool kami di Jl. Caringin, Kota Bandung.",
+          "Arah sebaliknya juga kami layani. Kiriman dari Bandung ikut jalur utama ke Jakarta, lalu diantar ke Cikarang dari sisi Jakarta. Untuk arah ini, siapkan tambahan setengah sampai satu hari kerja.",
+        ],
+      },
+      {
+        heading: "Area Pengantaran di Bandung Raya",
+        bullets: [
+          "**Kota Bandung:** seluruh kecamatan",
+          "**Kabupaten Bandung:** Dayeuhkolot, Banjaran, Soreang, Majalaya, Rancaekek, Cicalengka",
+          "**Bandung Barat:** Padalarang, Ngamprah, Cihampelas, Batujajar",
+          "**Cimahi:** Cimahi Selatan, Tengah, dan Utara",
+        ],
+      },
+      {
+        heading: "Pilih Layanan Sesuai Jadwal Produksi",
+        bullets: [
+          "**Reguler**: 1 sampai 2 hari kerja, untuk pengiriman rutin ke distributor.",
+          "**Ekspres**: pickup pagi, tiba sore atau malam di hari yang sama.",
+          "**Kontrak**: jadwal pickup tetap, armada dialokasikan, dan rekap bulanan. Cocok untuk pabrik yang mengirim setiap minggu.",
+        ],
+      },
+      {
+        heading: "Siapkan Ini Sebelum Truk Masuk Kawasan",
+        body: [
+          "Pickup di kawasan industri sering tertahan di gerbang, bukan di jalan. Empat informasi ini membantu truk masuk dan muat tanpa menunggu lama.",
+        ],
+        bullets: [
+          "Nama kawasan, blok, dan nomor gerbang atau loading dock",
+          "Aturan akses: surat pengantar, data sopir, atau nomor kendaraan yang harus didaftarkan",
+          "Jam muat yang tersedia, supaya pickup tidak berbenturan dengan pergantian shift",
+          "Jumlah koli atau palet, berat total, dan ada tidaknya forklift",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Bisa pickup di dalam kawasan Jababeka atau MM2100?",
+        a: "Bisa. Kami rutin masuk ke Jababeka, MM2100, EJIP, Delta Silicon, dan kawasan industri Cibitung. Beri tahu kami prosedur gerbang di lokasi Anda sebelum jadwal pickup.",
+      },
+      {
+        q: "Berapa lama pengiriman dari Cikarang ke Bandung?",
+        a: "Reguler 1 sampai 2 hari kerja. Ekspres bisa tiba di hari yang sama kalau pickup dilakukan pagi. Kemacetan saat pergantian shift dan kepadatan Tol Jakarta-Cikampek bisa memengaruhi jam tiba.",
+      },
+      {
+        q: "Apakah bisa sewa satu truk penuh dari Cikarang?",
+        a: "Bisa. Pilihannya mulai dari CDE sampai tronton dan wingbox. Sebutkan jenis barang, volume, dan alamat muatnya supaya kami bisa menentukan kendaraan yang sesuai.",
+      },
+      {
+        q: "Apakah pickup bisa di luar jam kerja?",
+        a: "Bisa disesuaikan dengan jadwal produksi Anda. Sampaikan jam muat yang dibutuhkan saat meminta penawaran, supaya kami bisa memastikan ketersediaan armadanya.",
+      },
+    ],
+    ctaHeading: "Ada barang yang perlu dikirim dari Cikarang?",
+    ctaBody:
+      "Sebutkan kawasan industri, alamat tujuan di Bandung, jenis barang, dan perkiraan volumenya. Kami hitungkan penawarannya beserta rincian biayanya.",
+    waPrefill:
+      "Halo, saya ingin menanyakan jasa ekspedisi dari Cikarang ke Bandung untuk pabrik kami.",
+    relatedHeading: "Layanan lainnya",
+  },
 ];
 
 const en: ServiceContent[] = [
@@ -514,6 +599,89 @@ const en: ServiceContent[] = [
       "Tell us the type of goods, estimated volume, and the addresses at both ends. We'll help work out the most efficient vehicle class before quoting.",
     waPrefill:
       "Hello, I'd like to ask about truck hire for the Jakarta-Bandung route.",
+    relatedHeading: "Other services",
+  },
+  {
+    key: "cikarang",
+    slug: "cikarang-bandung-freight",
+    h1: "Cikarang to Bandung Freight for Factories",
+    lead:
+      "Collection from factories and warehouses in the Cikarang industrial estates, delivered to the recipient's address in Greater Bandung. Ship by the package, by the pallet, or by the full truck.",
+    metaTitle: "Cikarang Bandung Freight Service for Factories",
+    metaDescription:
+      "Freight from Cikarang to Bandung for factories and distributors. Pickup in Jababeka, MM2100, EJIP, and Delta Silicon. Regular, express, and contract service.",
+    serviceName: "Cikarang to Bandung Freight Service",
+    serviceType: "Road freight service",
+    sections: [
+      {
+        heading: "Industrial Estates We Collect From",
+        bullets: [
+          "**Cikarang:** Jababeka, EJIP, and Delta Silicon",
+          "**West Cikarang and Cibitung:** MM2100 and the Cibitung industrial area",
+          "**Tambun:** business and industrial areas",
+          "**Karawang:** some locations near the Bekasi border, please confirm the address first",
+        ],
+      },
+      {
+        heading: "How Your Goods Reach Bandung",
+        body: [
+          "Cikarang collections are handled from the Jakarta side. Goods then travel on our daily Jakarta to Bandung line-haul and are delivered to the recipient from our depot on Jl. Caringin in Bandung City.",
+          "We cover the other direction too. Shipments from Bandung travel on the line-haul to Jakarta and are delivered to Cikarang from the Jakarta side. Allow another half to one business day for this direction.",
+        ],
+      },
+      {
+        heading: "Delivery Areas Across Greater Bandung",
+        bullets: [
+          "**Bandung City:** every district",
+          "**Bandung Regency:** Dayeuhkolot, Banjaran, Soreang, Majalaya, Rancaekek, Cicalengka",
+          "**West Bandung:** Padalarang, Ngamprah, Cihampelas, Batujajar",
+          "**Cimahi:** South, Central, and North Cimahi",
+        ],
+      },
+      {
+        heading: "Choose a Service Around Your Production Schedule",
+        bullets: [
+          "**Regular**: 1 to 2 business days, for routine shipments to distributors.",
+          "**Express**: morning pickup, afternoon or evening arrival on the same day.",
+          "**Contract**: fixed pickup slots, allocated vehicles, and a monthly summary. Suits factories that ship every week.",
+        ],
+      },
+      {
+        heading: "What to Prepare Before the Truck Arrives",
+        body: [
+          "Pickups in industrial estates are often held up at the gate, not on the road. These four details help the truck get in and load without a long wait.",
+        ],
+        bullets: [
+          "Estate name, block, and gate or loading dock number",
+          "Access rules: cover letter, driver details, or a vehicle number that must be registered",
+          "Available loading hours, so pickup does not clash with a shift change",
+          "Number of packages or pallets, total weight, and whether there is a forklift",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Can you collect inside Jababeka or MM2100?",
+        a: "Yes. We run regularly into Jababeka, MM2100, EJIP, Delta Silicon, and the Cibitung industrial area. Tell us the gate procedure at your site before the scheduled pickup.",
+      },
+      {
+        q: "How long does Cikarang to Bandung shipping take?",
+        a: "Regular service takes 1 to 2 business days. Express can arrive the same day with a morning pickup. Shift-change traffic and congestion on the Jakarta-Cikampek toll road can affect arrival times.",
+      },
+      {
+        q: "Can I hire a full truck from Cikarang?",
+        a: "Yes. Options range from CDE to tronton and wingbox. Tell us the type of goods, the volume, and the loading address so we can match the right vehicle.",
+      },
+      {
+        q: "Can pickup happen outside working hours?",
+        a: "It can be arranged around your production schedule. Tell us the loading time you need when you ask for a quote so we can confirm vehicle availability.",
+      },
+    ],
+    ctaHeading: "Have goods to ship from Cikarang?",
+    ctaBody:
+      "Tell us the industrial estate, the destination address in Bandung, the type of goods, and the estimated volume. We'll send a quote with the costs itemised.",
+    waPrefill:
+      "Hello, I'd like to ask about freight service from Cikarang to Bandung for our factory.",
     relatedHeading: "Other services",
   },
 ];

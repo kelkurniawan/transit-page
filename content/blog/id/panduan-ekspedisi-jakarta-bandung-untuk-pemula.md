@@ -14,6 +14,8 @@ Panduan ini ditulis khusus untuk Anda yang baru pertama kali menggunakan jasa an
 
 **Baca juga:** [7 Tips Memilih Jasa Ekspedisi Jakarta Bandung yang Tepat untuk Bisnis Anda](/blog/tips-memilih-jasa-ekspedisi-jakarta-bandung) · [Panduan Biaya Pengiriman Barang Jakarta Bandung 2026: Faktor dan Estimasi Harga](/blog/biaya-pengiriman-barang-jakarta-bandung)
 
+**Layanan terkait:** [Jasa Ekspedisi Jakarta ke Bandung](/layanan/ekspedisi-jakarta-bandung)
+
 ## Apa Bedanya Ekspedisi Cargo dengan Jasa Kurir Biasa?
 
 Sebelum mulai, penting untuk memahami perbedaan ini agar Anda tahu apa yang bisa diharapkan.

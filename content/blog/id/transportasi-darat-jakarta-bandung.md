@@ -14,6 +14,8 @@ Di antara berbagai moda transportasi yang tersedia, **transportasi darat tetap m
 
 **Baca juga:** [5 Keuntungan Menggunakan Ekspedisi Darat untuk Pengiriman Jakarta-Bandung](/blog/keuntungan-ekspedisi-darat-jakarta-bandung) · [Berapa Lama Pengiriman Barang dari Jakarta ke Bandung? Estimasi Waktu Lengkap](/blog/berapa-lama-pengiriman-barang-jakarta-ke-bandung)
 
+**Layanan terkait:** [Jasa Ekspedisi Jakarta ke Bandung](/layanan/ekspedisi-jakarta-bandung)
+
 ## Keunggulan Angkutan Barang via Jalur Darat
 
 ### 1. Fleksibilitas Pickup dan Delivery

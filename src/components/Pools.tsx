@@ -7,7 +7,7 @@ const POOLS = [
     src: "/images/kota-jakarta.jpg",
     width: 2000,
     height: 1125,
-    map: "https://www.google.com/maps?q=-6.1656,106.834",
+    map: "https://www.google.com/maps?cid=7213026111403762655",
   },
   {
     key: "bandung",

@@ -14,6 +14,8 @@ Banyak dari perusahaan-perusahaan ini memiliki kebutuhan pengiriman rutin ke Ban
 
 **Baca juga:** [Jasa Pengiriman Barang dari Tangerang, Serpong, dan BSD ke Bandung](/blog/pengiriman-barang-tangerang-serpong-bsd-ke-bandung) · [Berapa Lama Pengiriman Barang dari Jakarta ke Bandung? Estimasi Waktu Lengkap](/blog/berapa-lama-pengiriman-barang-jakarta-ke-bandung)
 
+**Layanan terkait:** [Jasa Ekspedisi Cikarang ke Bandung](/layanan/ekspedisi-cikarang-bandung)
+
 ## Area Pickup Kami di Bekasi
 
 Transit melayani pickup dari seluruh area Bekasi, termasuk:
