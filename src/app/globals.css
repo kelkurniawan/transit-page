@@ -870,7 +870,7 @@ section { padding: 80px 0; }
 
 .service-related {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 16px;
 }
 .service-related-card {

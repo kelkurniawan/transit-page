@@ -18,7 +18,8 @@
     "links": {
       "jakarta-bandung": "Jakarta ke Bandung",
       "bandung-jakarta": "Bandung ke Jakarta",
-      "sewa-truk": "Sewa truk"
+      "sewa-truk": "Sewa truk",
+      "cikarang": "Cikarang ke Bandung"
     },
     "copyright": "© 2001 sampai 2026 Transit",
     "createdBy": "Dibuat oleh"
@@ -95,7 +96,7 @@
     "jakarta": {
       "name": "Jakarta",
       "address": "Kantor pusat, Jl. Krekot Bunder IV No.61, Pasar Baru, Jakarta Pusat",
-      "area": "Jemput dan antar di Jakarta, Tangerang, Serpong, BSD, dan Bekasi termasuk Cikarang, Cibitung, dan MM2100.",
+      "area": "Jemput dan antar di Jakarta, Depok, Bogor, Tangerang, Serpong, BSD, dan Bekasi termasuk Cikarang, Cibitung, dan MM2100.",
       "map": "Buka pool Jakarta di Google Maps",
       "imageAlt": "Deretan gedung tinggi di Jakarta"
     },

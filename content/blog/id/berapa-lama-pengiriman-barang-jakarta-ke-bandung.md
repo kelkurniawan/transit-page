@@ -22,6 +22,8 @@ Sekarang mari kita bahas lebih detail.
 
 **Baca juga:** [Transportasi Darat Jakarta Bandung: Solusi Logistik Terpercaya untuk Bisnis](/blog/transportasi-darat-jakarta-bandung) · [Jasa Pengiriman Barang dari Tangerang, Serpong, dan BSD ke Bandung](/blog/pengiriman-barang-tangerang-serpong-bsd-ke-bandung)
 
+**Layanan terkait:** [Jasa Ekspedisi Jakarta ke Bandung](/layanan/ekspedisi-jakarta-bandung)
+
 ## Faktor yang Mempengaruhi Lama Pengiriman
 
 ### 1. Waktu Pickup

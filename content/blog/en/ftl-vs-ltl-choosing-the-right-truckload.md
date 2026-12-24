@@ -32,6 +32,8 @@ LTL means your cargo is **combined with other shipments** in the same truck. You
 
 **Read also:** [The Complete Bulk Cargo Shipping Checklist for Jakarta-Bandung](/en/blog/bulk-cargo-shipping-checklist-jakarta-bandung) · [Jakarta-Bandung Shipping Cost Guide 2026: Factors and Price Estimates](/en/blog/jakarta-bandung-shipping-costs)
 
+**Related service:** [Truck Hire Jakarta-Bandung](/en/services/truck-hire-jakarta-bandung)
+
 ## FTL vs LTL Comparison
 
 | Aspect | FTL | LTL |
