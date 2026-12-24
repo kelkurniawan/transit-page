@@ -161,6 +161,31 @@ Biarkan Vercel mendeteksi otomatis:
 
 ---
 
+## 6b. Sambungkan ke ERP (cek kiriman dan formulir penawaran)
+
+Cek kiriman (`/lacak`, `/en/track`) dan formulir penawaran (`/permintaan`, `/en/request`) hanya ada kalau
+dua env ini terisi. Tanpa salah satunya, section, menu, dan tautannya tidak tampil, alamatnya 404, dan
+tombol "Minta penawaran" membuka WhatsApp seperti biasa.
+
+| Env | Isi |
+|---|---|
+| `ERP_URL` | Alamat ERP tanpa garis miring di akhir, misalnya `https://erp.example.com` |
+| `ERP_KUNCI` | Kunci bersama, minimal 32 karakter, sama persis dengan `LANDING_KUNCI` di ERP |
+
+1. Buat kunci baru dengan `openssl rand -hex 32`. Isi sebagai `LANDING_KUNCI` di ERP dan `ERP_KUNCI` di
+   Vercel (Project → Settings → Environment Variables). Jangan menulisnya di repo dan jangan memberi awalan
+   `NEXT_PUBLIC_`, karena env berawalan itu ikut terkirim ke browser.
+2. Di Cloudflare Turnstile, tambahkan domain landing page (`transitexpress.my.id`) ke daftar hostname
+   widget yang dipakai ERP. Site key dikirim oleh ERP, jadi tidak ada env Turnstile di sini.
+3. **Deploy ulang.** Halaman situs dibuat saat build, jadi mengisi atau menghapus env baru terlihat setelah
+   deploy berikutnya.
+4. Periksa: cek satu surat jalan asli, kirim satu permintaan percobaan, buka link pribadinya, lalu pastikan
+   batas percobaan di ERP dihitung per IP pengunjung.
+
+Untuk mencoba di komputer sendiri, isi kedua env di `.env.local` (sudah masuk `.gitignore`).
+
+---
+
 ## 7. Hubungkan Domain ke Vercel
 
 1. Di Vercel dashboard → project → **Settings** → **Domains**

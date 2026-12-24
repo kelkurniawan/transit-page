@@ -1,5 +1,7 @@
 import type {MetadataRoute} from "next";
 import {getAllPosts} from "@/lib/blog";
+import {erpAktif} from "@/lib/erp";
+import {JALUR} from "@/lib/jalur";
 import {routing} from "@/i18n/routing";
 import {getAllServices, SERVICE_SEGMENT} from "@/lib/services";
 
@@ -30,6 +32,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.8,
       }
     );
+
+    if (erpAktif()) {
+      for (const jalur of Object.values(JALUR)) {
+        entries.push({
+          url: urlFor(locale, jalur[locale]),
+          lastModified: new Date(),
+          changeFrequency: "monthly",
+          priority: 0.8,
+        });
+      }
+    }
 
     for (const service of getAllServices(locale)) {
       entries.push({

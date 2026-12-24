@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
+import { routing } from "@/i18n/routing";
 import { waLink } from "@/lib/whatsapp";
 import {
   areaServed,
@@ -38,6 +39,7 @@ export default async function ServicePageView({
   const t = await getTranslations({ locale, namespace: "Service" });
   const path = servicePath(locale, service.key)!;
   const url = `${SITE_URL}${locale === "id" ? "" : `/${locale}`}${path}`;
+  const paths = Object.fromEntries(routing.locales.map((l) => [l, servicePath(l, service.key) ?? "/"]));
   const others = getAllServices(locale).filter((s) => s.key !== service.key);
 
   const serviceJsonLd = {
@@ -100,7 +102,7 @@ export default async function ServicePageView({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
-      <Navbar />
+      <Navbar paths={paths} />
       <main>
         <section className="service-hero">
           <div className="container">

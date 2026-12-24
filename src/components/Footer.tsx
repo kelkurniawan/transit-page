@@ -1,7 +1,9 @@
 import { useLocale, useTranslations } from "next-intl";
-import { waLink } from "@/lib/whatsapp";
 import { Link } from "@/i18n/navigation";
+import { erpAktif } from "@/lib/erp";
+import { JALUR, type Bahasa } from "@/lib/jalur";
 import { getAllServices, servicePath } from "@/lib/services";
+import QuoteLink from "./QuoteLink";
 
 /**
  * Akun media sosial Transit belum ada. Sebelumnya ketiga ikon ini tetap
@@ -43,26 +45,25 @@ const SOCIAL_LINKS: { label: string; url: string; icon: React.ReactNode }[] = [
   },
 ];
 
-export default function Footer() {
+export default function Footer({
+  cta = true,
+}: {
+  /** Mati di halaman formulir, yang tidak perlu mengajak ke dirinya sendiri. */
+  cta?: boolean;
+}) {
   const t = useTranslations("Footer");
   const tNav = useTranslations("Nav");
-  const tWa = useTranslations("WhatsApp");
   const locale = useLocale();
 
   return (
     <footer className="footer">
       <div className="container">
-        <div className="footer-cta">
-          <p>{t("heading")}</p>
-          <a
-            href={waLink(tWa("prefill.cta"))}
-            className="btn btn-primary btn-lg"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {tNav("quote")}
-          </a>
-        </div>
+        {cta ? (
+          <div className="footer-cta">
+            <p>{t("heading")}</p>
+            <QuoteLink prefill="cta" className="btn btn-primary btn-lg" />
+          </div>
+        ) : null}
         <div className="footer-bottom">
           <div>
             <p>{t("hours")}</p>
@@ -72,6 +73,7 @@ export default function Footer() {
             {getAllServices(locale).map((s) => (
               <Link href={servicePath(locale, s.key)!} key={s.key}>{t(`links.${s.key}`)}</Link>
             ))}
+            {erpAktif() ? <Link href={JALUR.lacak[locale as Bahasa]}>{tNav("track")}</Link> : null}
             <Link href="/blog">{tNav("blog")}</Link>
           </nav>
           <div>

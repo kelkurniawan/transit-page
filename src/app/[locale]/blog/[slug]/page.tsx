@@ -106,12 +106,12 @@ export default async function BlogPostPage({
   const dateLocale = locale === "id" ? "id-ID" : "en-US";
   const related = getRelatedPosts(locale, slug, 3);
 
-  const slugMap = Object.fromEntries(
-    routing.locales.map((l) => [
-      l,
-      l === locale ? slug : getTranslatedSlug(post.translationKey, l),
-    ])
-  ) as Record<string, string | null>;
+  const paths = Object.fromEntries(
+    routing.locales.map((l) => {
+      const pair = l === locale ? slug : getTranslatedSlug(post.translationKey, l);
+      return [l, pair ? `/blog/${pair}` : "/blog"];
+    })
+  );
 
   const articleJsonLd = {
     "@context": "https://schema.org",
@@ -151,7 +151,7 @@ export default async function BlogPostPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
-      <Navbar slugMap={slugMap} />
+      <Navbar paths={paths} />
       <article className="blog-post">
         <nav className="blog-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">{t("breadcrumbHome")}</Link> <span>/</span>{" "}

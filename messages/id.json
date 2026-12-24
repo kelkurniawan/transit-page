@@ -4,6 +4,7 @@
     "main": "Utama",
     "services": "Layanan",
     "process": "Cara kirim",
+    "track": "Cek kiriman",
     "pools": "Pool kami",
     "faq": "FAQ",
     "blog": "Blog",
@@ -32,13 +33,250 @@
       "mobileBar": "Halo, saya ingin meminta penawaran pengiriman barang.",
       "float": "Halo, saya ingin menanyakan layanan pengiriman barang.",
       "cta": "Halo, saya ingin mulai mengirim barang rute Jakarta Bandung. Boleh dibantu penawarannya?",
-      "blogPost": "Halo, saya baru membaca artikel “{title}” di website Transit dan ingin menanyakan layanan pengiriman."
+      "blogPost": "Halo, saya baru membaca artikel “{title}” di website Transit dan ingin menanyakan layanan pengiriman.",
+      "track": "Halo, saya ingin menanyakan status kiriman {number}.",
+      "trackPhoto": "Halo, saya ingin menanyakan status kiriman. Ini foto surat jalannya.",
+      "trackIdle": "Halo, saya ingin menanyakan status kiriman.",
+      "quoteForm": "Halo, saya ingin meminta penawaran pengiriman barang.",
+      "quoteSent": "Halo, saya sudah mengirim permintaan {number}."
     }
   },
   "Hero": {
     "title": "Angkutan barang Jakarta Bandung, dua arah setiap hari",
     "subtitle": "Jasa ekspedisi untuk pabrik dan distributor. Kami jemput di gudang Anda dan antar sampai alamat penerima.",
     "imageAlt": "Tiga truk barang di jalan tol dengan gedung bertingkat di belakangnya"
+  },
+  "Track": {
+    "title": "Barang Anda sampai mana?",
+    "intro": "Nomor dan kodenya tercetak di surat jalan.",
+    "number": "Nomor surat jalan",
+    "numberEmpty": "Isi nomor surat jalan.",
+    "code": "Kode lacak",
+    "codeHint": "8 huruf dan angka di bawah kode QR surat jalan",
+    "codeEmpty": "Isi kode lacak.",
+    "submit": "Cek kiriman",
+    "busy": "Mengecek kiriman",
+    "retry": "Coba lagi",
+    "wrong": "Nomor dan kode tidak cocok. Periksa lagi surat jalannya, huruf O dan angka 0 tidak pernah dipakai di kode.",
+    "limitedTitle": "Terlalu banyak percobaan",
+    "limitedBody": "Coba lagi pukul {time}, atau kirim foto surat jalan lewat WhatsApp.",
+    "limitedLink": "Kirim lewat WhatsApp",
+    "downTitle": "Status belum bisa dibaca",
+    "downBody": "Sistem kami sedang tidak bisa dihubungi. Kami bisa mengecek statusnya untuk Anda lewat WhatsApp.",
+    "ask": "Tanya lewat WhatsApp",
+    "idleTitle": "Statusnya tampil di sini",
+    "note": "Status berubah setiap barang diserahterimakan, bukan dari GPS.",
+    "summary": "{from} ke {to}, {count, number} koli",
+    "departed": "Berangkat {time}",
+    "pending": "Belum",
+    "replaced": "Surat jalan yang Anda cek sudah diganti dengan nomor ini.",
+    "cancelled": "Kalau Anda belum diberi tahu, tanyakan lewat WhatsApp.",
+    "status": {
+      "menunggu_barang": "Kiriman sudah terdaftar",
+      "dijemput": "Barang sudah diterima dari pengirim",
+      "di_gudang_asal": "Di gudang {from}",
+      "dalam_perjalanan": "Dalam perjalanan ke {to}",
+      "tiba_gudang_tujuan": "Sudah tiba di gudang {to}",
+      "dalam_pengantaran": "Sedang diantar ke penerima",
+      "siap_diambil": "Siap diambil di gudang {to}",
+      "terkirim": "Sudah diterima",
+      "diambil": "Sudah diambil",
+      "dibatalkan": "Surat jalan ini dibatalkan",
+      "unknown": "Kiriman Anda terdaftar"
+    },
+    "stages": {
+      "terbit": "Surat jalan terbit",
+      "dijemput": "{entry, select, dijemput {Dijemput dari pengirim} diantar_sendiri {Diantar pengirim ke gudang} other {Diterima dari pengirim}}",
+      "gudang_asal": "Di gudang {from}",
+      "berangkat": "{state, select, sekarang {Dalam perjalanan ke {to}} other {Berangkat ke {to}}}",
+      "tiba": "Tiba di gudang {to}",
+      "diantar": "Diantar ke penerima",
+      "siap_diambil": "Siap diambil di gudang {to}",
+      "diterima": "Diterima",
+      "diambil": "Diambil",
+      "unknown": "Tahap lain"
+    }
+  },
+  "Quote": {
+    "title": "Minta penawaran",
+    "intro": "Isi sekali, lalu lihat rincian harganya di link pribadi Anda. Belum ada pesanan yang berjalan sebelum Anda setuju.",
+    "loading": "Memuat pilihan",
+    "loadFailedTitle": "Formulir belum bisa dibuka",
+    "loadFailedBody": "Sistem kami sedang tidak bisa dihubungi. Coba lagi, atau kirim detail barangnya lewat WhatsApp.",
+    "wrongCount": "{count} isian perlu dibetulkan",
+    "groups": {
+      "route": "Rute",
+      "goods": "Barang",
+      "handover": "Jemput dan serah",
+      "payment": "Cara bayar",
+      "contact": "Kontak"
+    },
+    "sides": {
+      "JKT": "Jabodetabek",
+      "BDG": "Bandung Raya"
+    },
+    "pickRegion": "Pilih wilayah",
+    "pickOriginFirst": "Pilih tempat jemput dulu",
+    "pickPackaging": "Pilih kemasan",
+    "routeNote": "Barang dibawa ke gudang {from}, naik truk ke gudang {to}, lalu {handover, select, diambil {diambil penerima di sana} other {diantar ke penerima}}.",
+    "fields": {
+      "kotaAsal": "Dijemput di",
+      "kotaTujuan": "Diterima di",
+      "namaBarang": "Jenis barang",
+      "kemasan": "Kemasan",
+      "koli": "Jumlah koli",
+      "beratKg": "Perkiraan berat (kg)",
+      "tanggalSiap": "Tanggal siap dikirim",
+      "caraMasuk": "Barang masuk ke gudang kami",
+      "alamatJemput": "Alamat jemput",
+      "caraSerah": "Barang diterima",
+      "namaPenerima": "{as, select, penerima {Perusahaan pengirim} other {Perusahaan penerima}}",
+      "alamatTujuan": "Alamat tujuan",
+      "caraBayar": "Pilih cara bayar",
+      "sebagai": "Anda sebagai",
+      "namaPerusahaan": "Nama perusahaan",
+      "namaKontak": "Nama Anda",
+      "email": "Email (boleh kosong)",
+      "wa": "Nomor WhatsApp"
+    },
+    "choices": {
+      "dijemput": {
+        "label": "Dijemput Transit",
+        "hint": "Truk datang ke alamat {as, select, penerima {pengirim} other {Anda}}"
+      },
+      "diantar_sendiri": {
+        "label": "{as, select, penerima {Pengirim antar sendiri} other {Saya antar sendiri}}",
+        "hint": "Ke gudang {from, select, none {kami} other {{from}}}"
+      },
+      "diantar": {
+        "label": "Diantar ke alamat",
+        "hint": "Sampai tempat penerima"
+      },
+      "diambil": {
+        "label": "Diambil di gudang",
+        "hint": "Gudang {to, select, none {tujuan} other {{to}}}"
+      },
+      "di_muka": {
+        "label": "Di muka",
+        "hint": "Lunas sebelum dimuat"
+      },
+      "setelah_terkirim": {
+        "label": "Setelah terkirim",
+        "hint": "Lewat invoice"
+      },
+      "di_gudang": {
+        "label": "Di gudang",
+        "hint": "Saat barang diambil"
+      },
+      "pengirim": {
+        "label": "Pengirim"
+      },
+      "penerima": {
+        "label": "Penerima"
+      }
+    },
+    "errors": {
+      "kotaAsal": "Pilih tempat barang dijemput.",
+      "kotaTujuan": "Pilih tempat barang diterima.",
+      "namaBarang": "Tulis jenis barangnya, misalnya minuman kemasan.",
+      "kemasan": "Pilih kemasannya.",
+      "koli": "Tulis jumlahnya dengan angka, misalnya 20.",
+      "beratKg": "Tulis angka dalam kg, misalnya 3000.",
+      "tanggalSiap": "Pilih tanggal dari hari ini sampai setahun ke depan.",
+      "caraMasuk": "Pilih cara barang masuk ke gudang.",
+      "alamatJemput": "Tulis alamat jemputnya.",
+      "caraSerah": "Pilih cara barang diterima.",
+      "namaPenerima": "Tulis nama perusahaannya.",
+      "alamatTujuan": "Tulis alamat tujuannya.",
+      "caraBayar": "Bayar di gudang hanya untuk barang yang diambil di gudang.",
+      "sebagai": "Pilih salah satu.",
+      "namaPerusahaan": "Tulis nama perusahaan Anda.",
+      "namaKontak": "Tulis nama Anda.",
+      "email": "Alamat emailnya belum benar, misalnya nama@perusahaan.co.id.",
+      "wa": "Tulis nomor WhatsApp Indonesia, misalnya 0812 0000 0000.",
+      "waPendek": "Nomornya kurang panjang, misalnya 0812 0000 0000."
+    },
+    "preferWa": "Lebih suka lewat WhatsApp",
+    "sendWa": "Kirim lewat WhatsApp",
+    "ask": "Tanya lewat WhatsApp",
+    "retry": "Coba lagi",
+    "reviewTitle": "Periksa sebelum dikirim",
+    "change": "Ubah",
+    "changeRow": "Ubah {row}",
+    "review": {
+      "button": "Periksa permintaan",
+      "route": "Rute",
+      "goods": "Barang",
+      "ready": "Siap dikirim",
+      "pickup": "Jemput",
+      "handover": "Serah",
+      "payment": "Cara bayar",
+      "contact": "Kontak",
+      "routeValue": "{from} ke {to}",
+      "goodsValue": "{count, number} {packaging, select, lainnya {koli} other {{packaging}}} {goods}, sekitar {kg, number} kg",
+      "dijemput": "Dijemput Transit di {company}, {address}",
+      "diantar_sendiri": "Diantar {company} ke gudang {hub}",
+      "diantar": "Diantar ke {company}, {address}",
+      "diambil": "Diambil {company} di gudang {hub}",
+      "di_muka": "Di muka, lunas sebelum barang dimuat",
+      "setelah_terkirim": "Setelah terkirim, lewat invoice",
+      "di_gudang": "Di gudang, saat barang diambil",
+      "contactValue": "{name}, {company} ({as})"
+    },
+    "botChecking": "Memeriksa bahwa Anda bukan robot",
+    "botPassed": "Bukan robot, sudah diperiksa",
+    "botBy": "Pemeriksaan Cloudflare Turnstile",
+    "botFailed": "Pemeriksaan robot belum bisa dimuat",
+    "botFailedBody": "Periksa koneksi internet Anda, lalu coba lagi.",
+    "send": "Kirim permintaan",
+    "sending": "Mengirim permintaan",
+    "sendAgain": "Kirim lagi",
+    "sendNote": "Mengirim permintaan belum membuat pesanan dan belum ada biaya.",
+    "notices": {
+      "down": {
+        "title": "Belum ada jawaban dari sistem kami",
+        "body": "Isian Anda masih ada. Kirim lagi, permintaannya tidak akan tercatat dua kali."
+      },
+      "limited": {
+        "title": "Terlalu banyak permintaan",
+        "body": "Coba lagi pukul {time}, atau kirim lewat WhatsApp."
+      },
+      "bot": {
+        "title": "Pemeriksaan robot perlu diulang",
+        "body": "Tunggu sampai pemeriksaannya selesai, lalu kirim lagi."
+      },
+      "duplicate": {
+        "title": "Permintaan ini sudah pernah masuk",
+        "body": "Kiriman sebelumnya dari halaman ini sudah kami terima. Minta link pribadinya lewat WhatsApp, atau kirim lagi kalau ini memang permintaan baru."
+      }
+    },
+    "afterTitle": "Setelah dikirim",
+    "sentNext": "Selanjutnya",
+    "next": [
+      {
+        "title": "Kami periksa rute dan barangnya",
+        "desc": "Admin menghitung harga, bukan sistem otomatis."
+      },
+      {
+        "title": "Harga muncul di link pribadi Anda",
+        "desc": "Lengkap dengan rincian biaya."
+      },
+      {
+        "title": "Anda setuju atau minta ubah",
+        "desc": "Barang baru dijemput setelah harga disetujui."
+      }
+    ],
+    "sentTitle": "Permintaan Anda sudah masuk",
+    "sentNumber": "Nomor permintaan",
+    "sentLink": "Link pribadi Anda",
+    "sentLinkHint": "Simpan link ini. Harga dan status permintaan hanya bisa dilihat dari sini.",
+    "copy": "Salin link",
+    "copied": "Link tersalin",
+    "copyFailed": "Link belum tersalin. Teksnya sudah dipilih, salin dari kotak di atas.",
+    "open": "Buka permintaan saya",
+    "startOver": "Buat permintaan baru",
+    "startOverNote": "Salin link di atas sebelum membuat permintaan baru, karena halaman ini tidak menampilkannya lagi.",
+    "sentWarning": "Siapa pun yang memegang link ini bisa membuka permintaan Anda. Ada yang ingin ditanyakan?"
   },
   "About": {
     "text": "Sejak 2001 kami mengangkut bahan baku, produk jadi, dan stok toko di antara Jakarta dan Bandung. 99% kiriman tiba tepat waktu, 0% barang rusak."
@@ -196,6 +434,14 @@
     "blog": {
       "title": "Tips Ekspedisi & Logistik Jakarta Bandung",
       "description": "Baca artikel dan tips seputar jasa ekspedisi, pengiriman barang, logistik, dan angkutan cargo rute Jakarta-Bandung dari Transit."
+    },
+    "lacak": {
+      "title": "Cek Kiriman Jakarta Bandung",
+      "description": "Lihat posisi kiriman Anda di rute Jakarta Bandung dengan nomor surat jalan dan kode lacak yang tercetak di surat jalan Transit."
+    },
+    "permintaan": {
+      "title": "Minta Penawaran Pengiriman Jakarta Bandung",
+      "description": "Isi rute, barang, dan cara jemput serta serah. Rincian harga dari admin Transit bisa dilihat di link pribadi Anda, dan barang baru dijemput setelah Anda setuju."
     }
   },
   "Schema": {

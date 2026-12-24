@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { Analytics } from "@vercel/analytics/next";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import AnalyticsEvents from "@/components/AnalyticsEvents";
@@ -94,6 +94,9 @@ export default async function RootLayout({
   setRequestLocale(locale);
 
   const t = await getTranslations({ locale, namespace: "Schema" });
+
+  // Teks formulir hanya dikirim ke halaman formulir (QuotePageView).
+  const { Quote: _, ...messages } = await getMessages();
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -207,7 +210,7 @@ export default async function RootLayout({
         <div className="page-loader" aria-hidden="true">
           <LogoIcon className="page-loader-icon" />
         </div>
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider messages={messages}>{children}</NextIntlClientProvider>
         <AnalyticsEvents />
         <Analytics />
         {GA_ID ? <GoogleAnalytics gaId={GA_ID} /> : null}

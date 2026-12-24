@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import Track from "@/components/Track";
 import About from "@/components/About";
 import Services from "@/components/Services";
 import Process from "@/components/Process";
@@ -9,6 +10,7 @@ import Pools from "@/components/Pools";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 import MobileCTABar from "@/components/MobileCTABar";
+import { erpAktif } from "@/lib/erp";
 
 export async function generateMetadata({
   params,
@@ -57,6 +59,7 @@ export default async function Home({
       <Navbar />
       <main>
         <Hero />
+        {erpAktif() ? <Track heading="h2" /> : null}
         <About />
         <Services />
         <Process />
